@@ -1,0 +1,1554 @@
+date,symbol,marketcapname,sector
+04-05-2026 9:15 AM,VOLTAS,Largecap,Consumer Discretionary
+04-05-2026 9:15 AM,DMART,Largecap,Consumer Discretionary
+04-05-2026 9:15 AM,CDSL,Largecap,Financials
+04-05-2026 9:45 AM,OIL,Largecap,Energy
+04-05-2026 10:00 AM,OIL,Largecap,Energy
+04-05-2026 10:00 AM,DMART,Largecap,Consumer Discretionary
+04-05-2026 11:30 AM,DMART,Largecap,Consumer Discretionary
+04-05-2026 11:45 AM,DMART,Largecap,Consumer Discretionary
+05-05-2026 9:15 AM,ONGC,Largecap,Energy
+05-05-2026 9:30 AM,VOLTAS,Largecap,Consumer Discretionary
+05-05-2026 9:45 AM,OIL,Largecap,Energy
+05-05-2026 10:15 AM,VOLTAS,Largecap,Consumer Discretionary
+05-05-2026 10:30 AM,VOLTAS,Largecap,Consumer Discretionary
+05-05-2026 10:30 AM,OIL,Largecap,Energy
+05-05-2026 11:15 AM,SBIN,Largecap,Bank
+05-05-2026 11:30 AM,SBIN,Largecap,Bank
+05-05-2026 11:30 AM,WIPRO,Largecap,I.T
+05-05-2026 12:45 PM,PNB,Largecap,Bank
+05-05-2026 2:45 PM,WIPRO,Largecap,I.T
+05-05-2026 3:00 PM,VOLTAS,Largecap,Consumer Discretionary
+05-05-2026 3:15 PM,VOLTAS,Largecap,Consumer Discretionary
+06-05-2026 9:15 AM,LT,Largecap,Realty
+06-05-2026 9:15 AM,UNITDSPR,Largecap,FMCG
+06-05-2026 9:30 AM,BLUESTARCO,Largecap,Consumer Discretionary
+06-05-2026 10:30 AM,ONGC,Largecap,Energy
+06-05-2026 11:00 AM,ONGC,Largecap,Energy
+06-05-2026 12:15 PM,WIPRO,Largecap,I.T
+06-05-2026 12:30 PM,WIPRO,Largecap,I.T
+06-05-2026 12:45 PM,WIPRO,Largecap,I.T
+06-05-2026 1:30 PM,OIL,Largecap,Energy
+06-05-2026 1:45 PM,UNITDSPR,Largecap,FMCG
+06-05-2026 1:45 PM,OIL,Largecap,Energy
+06-05-2026 2:30 PM,ONGC,Largecap,Energy
+06-05-2026 2:45 PM,ONGC,Largecap,Energy
+06-05-2026 2:45 PM,OIL,Largecap,Energy
+06-05-2026 3:00 PM,ONGC,Largecap,Energy
+06-05-2026 3:00 PM,OIL,Largecap,Energy
+06-05-2026 3:15 PM,POWERGRID,Largecap,Power & Utilities
+07-05-2026 9:15 AM,POWERGRID,Largecap,Power & Utilities
+07-05-2026 9:45 AM,BLUESTARCO,Largecap,Consumer Discretionary
+07-05-2026 9:45 AM,VOLTAS,Largecap,Consumer Discretionary
+07-05-2026 11:00 AM,ABB,Largecap,Industrials
+07-05-2026 11:30 AM,WIPRO,Largecap,I.T
+07-05-2026 1:00 PM,DIXON,Largecap,Consumer Discretionary
+07-05-2026 2:15 PM,BLUESTARCO,Largecap,Consumer Discretionary
+07-05-2026 2:15 PM,WIPRO,Largecap,I.T
+07-05-2026 3:00 PM,TCS,Largecap,I.T
+07-05-2026 3:00 PM,DIXON,Largecap,Consumer Discretionary
+08-05-2026 9:15 AM,BLUESTARCO,Largecap,Consumer Discretionary
+08-05-2026 9:15 AM,VOLTAS,Largecap,Consumer Discretionary
+08-05-2026 9:15 AM,BRITANNIA,Largecap,FMCG
+08-05-2026 9:15 AM,PGEL,Midcap,Consumer Discretionary
+08-05-2026 9:30 AM,VOLTAS,Largecap,Consumer Discretionary
+08-05-2026 9:30 AM,PGEL,Midcap,Consumer Discretionary
+08-05-2026 9:30 AM,IREDA,Largecap,Financials
+08-05-2026 10:00 AM,DALBHARAT,Largecap,Building Materials
+08-05-2026 10:15 AM,VOLTAS,Largecap,Consumer Discretionary
+08-05-2026 10:45 AM,DALBHARAT,Largecap,Building Materials
+08-05-2026 11:00 AM,DALBHARAT,Largecap,Building Materials
+08-05-2026 11:15 AM,VOLTAS,Largecap,Consumer Discretionary
+08-05-2026 11:15 AM,DALBHARAT,Largecap,Building Materials
+08-05-2026 12:30 PM,BRITANNIA,Largecap,FMCG
+08-05-2026 12:30 PM,DALBHARAT,Largecap,Building Materials
+08-05-2026 1:45 PM,SBIN,Largecap,Bank
+08-05-2026 1:45 PM,PNB,Largecap,Bank
+08-05-2026 1:45 PM,DALBHARAT,Largecap,Building Materials
+08-05-2026 1:45 PM,DIXON,Largecap,Consumer Discretionary
+08-05-2026 2:00 PM,SBIN,Largecap,Bank
+08-05-2026 2:00 PM,PNB,Largecap,Bank
+08-05-2026 2:00 PM,DALBHARAT,Largecap,Building Materials
+08-05-2026 2:00 PM,DIXON,Largecap,Consumer Discretionary
+08-05-2026 3:00 PM,DALBHARAT,Largecap,Building Materials
+08-05-2026 3:15 PM,VOLTAS,Largecap,Consumer Discretionary
+11-05-2026 9:15 AM,ABB,Largecap,Industrials
+11-05-2026 9:15 AM,HINDPETRO,Largecap,Energy
+11-05-2026 9:15 AM,SBIN,Largecap,Bank
+11-05-2026 9:15 AM,TRENT,Largecap,Consumer Discretionary
+11-05-2026 9:15 AM,LUPIN,Largecap,Healthcare
+11-05-2026 9:15 AM,BPCL,Largecap,Energy
+11-05-2026 9:15 AM,BRITANNIA,Largecap,FMCG
+11-05-2026 9:15 AM,EICHERMOT,Largecap,Auto
+11-05-2026 9:15 AM,SUPREMEIND,Largecap,Plastic products
+11-05-2026 9:15 AM,HAVELLS,Largecap,Consumer Discretionary
+11-05-2026 9:15 AM,GVT&D,Largecap,Industrials
+11-05-2026 9:15 AM,IOC,Largecap,Energy
+11-05-2026 9:15 AM,PNB,Largecap,Bank
+11-05-2026 9:15 AM,BAJAJFINSV,Largecap,Financials
+11-05-2026 9:15 AM,NHPC,Largecap,Power & Utilities
+11-05-2026 9:15 AM,JSWENERGY,Largecap,Power & Utilities
+11-05-2026 9:15 AM,DALBHARAT,Largecap,Building Materials
+11-05-2026 9:15 AM,INOXWIND,Midcap,Industrials
+11-05-2026 9:15 AM,ADANIENSOL,Largecap,Power & Utilities
+11-05-2026 9:15 AM,CDSL,Largecap,Financials
+11-05-2026 9:15 AM,SBICARD,Largecap,Financials
+11-05-2026 9:15 AM,MAZDOCK,Largecap,Aerospace & Defence
+11-05-2026 9:15 AM,IRFC,Largecap,Financials
+11-05-2026 9:15 AM,JIOFIN,Largecap,Financials
+11-05-2026 9:15 AM,IREDA,Largecap,Financials
+11-05-2026 9:30 AM,SBIN,Largecap,Bank
+11-05-2026 9:30 AM,LUPIN,Largecap,Healthcare
+11-05-2026 9:30 AM,BPCL,Largecap,Energy
+11-05-2026 9:30 AM,GVT&D,Largecap,Industrials
+11-05-2026 9:30 AM,IOC,Largecap,Energy
+11-05-2026 9:30 AM,PNB,Largecap,Bank
+11-05-2026 9:30 AM,UNIONBANK,Largecap,Bank
+11-05-2026 9:30 AM,PFC,Largecap,Financials
+11-05-2026 9:30 AM,RECLTD,Largecap,Financials
+11-05-2026 9:30 AM,MUTHOOTFIN,Largecap,Financials
+11-05-2026 9:30 AM,ADANIENSOL,Largecap,Power & Utilities
+11-05-2026 9:30 AM,CDSL,Largecap,Financials
+11-05-2026 9:30 AM,RVNL,Largecap,Realty
+11-05-2026 9:30 AM,MAZDOCK,Largecap,Aerospace & Defence
+11-05-2026 9:30 AM,IRFC,Largecap,Financials
+11-05-2026 9:30 AM,KALYANKJIL,Largecap,Consumer Discretionary
+11-05-2026 9:30 AM,ETERNAL,Largecap,I.T
+11-05-2026 9:30 AM,JIOFIN,Largecap,Financials
+11-05-2026 9:30 AM,IREDA,Largecap,Financials
+11-05-2026 9:30 AM,VMM,Largecap,Consumer Discretionary
+11-05-2026 9:45 AM,SBIN,Largecap,Bank
+11-05-2026 9:45 AM,LUPIN,Largecap,Healthcare
+11-05-2026 9:45 AM,ASHOKLEY,Largecap,Auto
+11-05-2026 9:45 AM,NAUKRI,Largecap,I.T
+11-05-2026 9:45 AM,PFC,Largecap,Financials
+11-05-2026 9:45 AM,PGEL,Midcap,Consumer Discretionary
+11-05-2026 9:45 AM,ADANIENSOL,Largecap,Power & Utilities
+11-05-2026 9:45 AM,MAZDOCK,Largecap,Aerospace & Defence
+11-05-2026 9:45 AM,KALYANKJIL,Largecap,Consumer Discretionary
+11-05-2026 9:45 AM,JIOFIN,Largecap,Financials
+11-05-2026 10:00 AM,DALBHARAT,Largecap,Building Materials
+11-05-2026 10:00 AM,PGEL,Midcap,Consumer Discretionary
+11-05-2026 10:15 AM,LT,Largecap,Realty
+11-05-2026 10:15 AM,NHPC,Largecap,Power & Utilities
+11-05-2026 10:15 AM,GODREJPROP,Largecap,Realty
+11-05-2026 10:30 AM,NHPC,Largecap,Power & Utilities
+11-05-2026 10:30 AM,JSWENERGY,Largecap,Power & Utilities
+11-05-2026 10:30 AM,DALBHARAT,Largecap,Building Materials
+11-05-2026 10:30 AM,MAZDOCK,Largecap,Aerospace & Defence
+11-05-2026 10:30 AM,ETERNAL,Largecap,I.T
+11-05-2026 10:45 AM,VMM,Largecap,Consumer Discretionary
+11-05-2026 11:00 AM,SIEMENS,Largecap,Industrials
+11-05-2026 12:45 PM,HDFCAMC,Largecap,Financials
+11-05-2026 1:15 PM,INDIANB,Largecap,Bank
+11-05-2026 1:15 PM,HDFCAMC,Largecap,Financials
+11-05-2026 1:30 PM,CANBK,Largecap,Bank
+11-05-2026 2:15 PM,BAJFINANCE,Largecap,Financials
+11-05-2026 2:45 PM,SBIN,Largecap,Bank
+11-05-2026 2:45 PM,INOXWIND,Midcap,Industrials
+11-05-2026 2:45 PM,JIOFIN,Largecap,Financials
+11-05-2026 3:00 PM,BAJFINANCE,Largecap,Financials
+11-05-2026 3:00 PM,BEL,Largecap,Aerospace & Defence
+11-05-2026 3:00 PM,SBIN,Largecap,Bank
+11-05-2026 3:00 PM,HDFCBANK,Largecap,Bank
+11-05-2026 3:00 PM,TATAELXSI,Largecap,I.T
+11-05-2026 3:00 PM,ASHOKLEY,Largecap,Auto
+11-05-2026 3:00 PM,HAVELLS,Largecap,Consumer Discretionary
+11-05-2026 3:00 PM,GVT&D,Largecap,Industrials
+11-05-2026 3:00 PM,IOC,Largecap,Energy
+11-05-2026 3:00 PM,GAIL,Largecap,Energy
+11-05-2026 3:00 PM,TVSMOTOR,Largecap,Auto
+11-05-2026 3:00 PM,PNB,Largecap,Bank
+11-05-2026 3:00 PM,PETRONET,Largecap,Energy
+11-05-2026 3:00 PM,SUZLON,Largecap,Industrials
+11-05-2026 3:00 PM,PFC,Largecap,Financials
+11-05-2026 3:00 PM,JUBLFOOD,Largecap,Consumer Discretionary
+11-05-2026 3:00 PM,OBEROIRLTY,Largecap,Realty
+11-05-2026 3:00 PM,PRESTIGE,Largecap,Realty
+11-05-2026 3:00 PM,PGEL,Midcap,Consumer Discretionary
+11-05-2026 3:00 PM,INOXWIND,Midcap,Industrials
+11-05-2026 3:00 PM,RVNL,Largecap,Realty
+11-05-2026 3:00 PM,ANGELONE,Largecap,Financials
+11-05-2026 3:00 PM,IRFC,Largecap,Financials
+11-05-2026 3:00 PM,KFINTECH,Midcap,Financials
+11-05-2026 3:00 PM,JIOFIN,Largecap,Financials
+11-05-2026 3:00 PM,IREDA,Largecap,Financials
+11-05-2026 3:00 PM,WAAREEENER,Largecap,Industrials
+11-05-2026 3:15 PM,WIPRO,Largecap,I.T
+11-05-2026 3:15 PM,JIOFIN,Largecap,Financials
+12-05-2026 9:15 AM,ABB,Largecap,Industrials
+12-05-2026 9:15 AM,BAJFINANCE,Largecap,Financials
+12-05-2026 9:15 AM,BEL,Largecap,Aerospace & Defence
+12-05-2026 9:15 AM,EXIDEIND,Largecap,Auto
+12-05-2026 9:15 AM,HINDPETRO,Largecap,Energy
+12-05-2026 9:15 AM,TRENT,Largecap,Consumer Discretionary
+12-05-2026 9:15 AM,TATAPOWER,Largecap,Power & Utilities
+12-05-2026 9:15 AM,TATAELXSI,Largecap,I.T
+12-05-2026 9:15 AM,ASHOKLEY,Largecap,Auto
+12-05-2026 9:15 AM,PHOENIXLTD,Largecap,Realty
+12-05-2026 9:15 AM,WIPRO,Largecap,I.T
+12-05-2026 9:15 AM,SUPREMEIND,Largecap,Plastic products
+12-05-2026 9:15 AM,HAVELLS,Largecap,Consumer Discretionary
+12-05-2026 9:15 AM,MPHASIS,Largecap,I.T
+12-05-2026 9:15 AM,IOC,Largecap,Energy
+12-05-2026 9:15 AM,GAIL,Largecap,Energy
+12-05-2026 9:15 AM,ICICIBANK,Largecap,Bank
+12-05-2026 9:15 AM,TVSMOTOR,Largecap,Auto
+12-05-2026 9:15 AM,PNB,Largecap,Bank
+12-05-2026 9:15 AM,OFSS,Largecap,I.T
+12-05-2026 9:15 AM,PETRONET,Largecap,Energy
+12-05-2026 9:15 AM,TCS,Largecap,I.T
+12-05-2026 9:15 AM,TECHM,Largecap,I.T
+12-05-2026 9:15 AM,NAUKRI,Largecap,I.T
+12-05-2026 9:15 AM,DLF,Largecap,Realty
+12-05-2026 9:15 AM,POWERGRID,Largecap,Power & Utilities
+12-05-2026 9:15 AM,RECLTD,Largecap,Financials
+12-05-2026 9:15 AM,BAJAJFINSV,Largecap,Financials
+12-05-2026 9:15 AM,NHPC,Largecap,Power & Utilities
+12-05-2026 9:15 AM,JSWENERGY,Largecap,Power & Utilities
+12-05-2026 9:15 AM,GODREJPROP,Largecap,Realty
+12-05-2026 9:15 AM,PRESTIGE,Largecap,Realty
+12-05-2026 9:15 AM,MUTHOOTFIN,Largecap,Financials
+12-05-2026 9:15 AM,PGEL,Midcap,Consumer Discretionary
+12-05-2026 9:15 AM,INOXWIND,Midcap,Industrials
+12-05-2026 9:15 AM,IDFCFIRSTB,Largecap,Bank
+12-05-2026 9:15 AM,AUBANK,Largecap,Bank
+12-05-2026 9:15 AM,CDSL,Largecap,Financials
+12-05-2026 9:15 AM,COCHINSHIP,Largecap,Aerospace & Defence
+12-05-2026 9:15 AM,BDL,Largecap,Aerospace & Defence
+12-05-2026 9:15 AM,HDFCAMC,Largecap,Financials
+12-05-2026 9:15 AM,RVNL,Largecap,Realty
+12-05-2026 9:15 AM,KPITTECH,Largecap,I.T
+12-05-2026 9:15 AM,SBICARD,Largecap,Financials
+12-05-2026 9:15 AM,ANGELONE,Largecap,Financials
+12-05-2026 9:15 AM,MAZDOCK,Largecap,Aerospace & Defence
+12-05-2026 9:15 AM,IRFC,Largecap,Financials
+12-05-2026 9:15 AM,KALYANKJIL,Largecap,Consumer Discretionary
+12-05-2026 9:15 AM,LODHA,Largecap,Realty
+12-05-2026 9:15 AM,KFINTECH,Midcap,Financials
+12-05-2026 9:15 AM,JIOFIN,Largecap,Financials
+12-05-2026 9:15 AM,IREDA,Largecap,Financials
+12-05-2026 9:15 AM,PREMIERENE,Largecap,Services
+12-05-2026 9:15 AM,VMM,Largecap,Consumer Discretionary
+12-05-2026 9:30 AM,ABB,Largecap,Industrials
+12-05-2026 9:30 AM,HINDPETRO,Largecap,Energy
+12-05-2026 9:30 AM,WIPRO,Largecap,I.T
+12-05-2026 9:30 AM,IOC,Largecap,Energy
+12-05-2026 9:30 AM,TCS,Largecap,I.T
+12-05-2026 9:30 AM,DLF,Largecap,Realty
+12-05-2026 9:30 AM,GODREJPROP,Largecap,Realty
+12-05-2026 9:30 AM,MUTHOOTFIN,Largecap,Financials
+12-05-2026 9:30 AM,MAZDOCK,Largecap,Aerospace & Defence
+12-05-2026 9:30 AM,KAYNES,Largecap,Consumer Discretionary
+12-05-2026 9:30 AM,PREMIERENE,Largecap,Services
+12-05-2026 9:45 AM,INFY,Largecap,I.T
+12-05-2026 9:45 AM,HCLTECH,Largecap,I.T
+12-05-2026 9:45 AM,TCS,Largecap,I.T
+12-05-2026 9:45 AM,PERSISTENT,Largecap,I.T
+12-05-2026 9:45 AM,KAYNES,Largecap,Consumer Discretionary
+12-05-2026 10:00 AM,ANGELONE,Largecap,Financials
+12-05-2026 10:00 AM,KAYNES,Largecap,Consumer Discretionary
+12-05-2026 10:00 AM,KFINTECH,Midcap,Financials
+12-05-2026 10:15 AM,TRENT,Largecap,Consumer Discretionary
+12-05-2026 10:15 AM,FEDERALBNK,Largecap,Bank
+12-05-2026 10:15 AM,WIPRO,Largecap,I.T
+12-05-2026 10:15 AM,HCLTECH,Largecap,I.T
+12-05-2026 10:15 AM,TCS,Largecap,I.T
+12-05-2026 10:15 AM,LTM,Largecap,I.T
+12-05-2026 10:30 AM,WIPRO,Largecap,I.T
+12-05-2026 10:30 AM,PERSISTENT,Largecap,I.T
+12-05-2026 10:30 AM,COCHINSHIP,Largecap,Aerospace & Defence
+12-05-2026 10:45 AM,TATAPOWER,Largecap,Power & Utilities
+12-05-2026 10:45 AM,HCLTECH,Largecap,I.T
+12-05-2026 10:45 AM,BDL,Largecap,Aerospace & Defence
+12-05-2026 10:45 AM,KFINTECH,Midcap,Financials
+12-05-2026 11:00 AM,BAJFINANCE,Largecap,Financials
+12-05-2026 11:00 AM,SBIN,Largecap,Bank
+12-05-2026 11:00 AM,BAJAJFINSV,Largecap,Financials
+12-05-2026 11:00 AM,JIOFIN,Largecap,Financials
+12-05-2026 11:00 AM,IREDA,Largecap,Financials
+12-05-2026 11:00 AM,PREMIERENE,Largecap,Services
+12-05-2026 11:15 AM,BEL,Largecap,Aerospace & Defence
+12-05-2026 11:15 AM,TATAPOWER,Largecap,Power & Utilities
+12-05-2026 11:15 AM,ADANIENSOL,Largecap,Power & Utilities
+12-05-2026 11:30 AM,FEDERALBNK,Largecap,Bank
+12-05-2026 11:30 AM,DLF,Largecap,Realty
+12-05-2026 11:30 AM,PRESTIGE,Largecap,Realty
+12-05-2026 11:30 AM,ADANIENSOL,Largecap,Power & Utilities
+12-05-2026 11:30 AM,LTM,Largecap,I.T
+12-05-2026 11:30 AM,IREDA,Largecap,Financials
+12-05-2026 11:45 AM,IREDA,Largecap,Financials
+12-05-2026 12:00 PM,INFY,Largecap,I.T
+12-05-2026 12:00 PM,TATAELXSI,Largecap,I.T
+12-05-2026 12:00 PM,HCLTECH,Largecap,I.T
+12-05-2026 12:00 PM,ADANIENSOL,Largecap,Power & Utilities
+12-05-2026 12:00 PM,LTM,Largecap,I.T
+12-05-2026 12:00 PM,PREMIERENE,Largecap,Services
+12-05-2026 12:15 PM,INFY,Largecap,I.T
+12-05-2026 12:15 PM,VOLTAS,Largecap,Consumer Discretionary
+12-05-2026 12:15 PM,GVT&D,Largecap,Industrials
+12-05-2026 12:15 PM,DLF,Largecap,Realty
+12-05-2026 12:30 PM,LT,Largecap,Realty
+12-05-2026 12:30 PM,PHOENIXLTD,Largecap,Realty
+12-05-2026 12:30 PM,HAVELLS,Largecap,Consumer Discretionary
+12-05-2026 12:30 PM,GODREJPROP,Largecap,Realty
+12-05-2026 12:30 PM,MUTHOOTFIN,Largecap,Financials
+12-05-2026 12:30 PM,CDSL,Largecap,Financials
+12-05-2026 12:30 PM,COCHINSHIP,Largecap,Aerospace & Defence
+12-05-2026 12:30 PM,MAZDOCK,Largecap,Aerospace & Defence
+12-05-2026 12:30 PM,IRFC,Largecap,Financials
+12-05-2026 12:30 PM,KAYNES,Largecap,Consumer Discretionary
+12-05-2026 12:30 PM,JIOFIN,Largecap,Financials
+12-05-2026 12:30 PM,WAAREEENER,Largecap,Industrials
+12-05-2026 12:30 PM,VMM,Largecap,Consumer Discretionary
+12-05-2026 12:45 PM,PHOENIXLTD,Largecap,Realty
+12-05-2026 12:45 PM,GODREJPROP,Largecap,Realty
+12-05-2026 12:45 PM,PRESTIGE,Largecap,Realty
+12-05-2026 12:45 PM,MUTHOOTFIN,Largecap,Financials
+12-05-2026 12:45 PM,CDSL,Largecap,Financials
+12-05-2026 1:00 PM,ADANIENSOL,Largecap,Power & Utilities
+12-05-2026 1:15 PM,RELIANCE,Largecap,Energy
+12-05-2026 1:15 PM,HAVELLS,Largecap,Consumer Discretionary
+12-05-2026 1:30 PM,BEL,Largecap,Aerospace & Defence
+12-05-2026 1:30 PM,HAVELLS,Largecap,Consumer Discretionary
+12-05-2026 1:30 PM,ULTRACEMCO,Largecap,Building Materials
+12-05-2026 1:30 PM,PRESTIGE,Largecap,Realty
+12-05-2026 1:30 PM,LTM,Largecap,I.T
+12-05-2026 1:30 PM,ANGELONE,Largecap,Financials
+12-05-2026 1:30 PM,KAYNES,Largecap,Consumer Discretionary
+12-05-2026 1:30 PM,PREMIERENE,Largecap,Services
+12-05-2026 1:45 PM,BEL,Largecap,Aerospace & Defence
+12-05-2026 1:45 PM,BLUESTARCO,Largecap,Consumer Discretionary
+12-05-2026 1:45 PM,HAVELLS,Largecap,Consumer Discretionary
+12-05-2026 1:45 PM,IDFCFIRSTB,Largecap,Bank
+12-05-2026 1:45 PM,BDL,Largecap,Aerospace & Defence
+12-05-2026 1:45 PM,LODHA,Largecap,Realty
+12-05-2026 1:45 PM,PREMIERENE,Largecap,Services
+12-05-2026 2:00 PM,BAJFINANCE,Largecap,Financials
+12-05-2026 2:00 PM,BEL,Largecap,Aerospace & Defence
+12-05-2026 2:00 PM,WIPRO,Largecap,I.T
+12-05-2026 2:00 PM,SUPREMEIND,Largecap,Plastic products
+12-05-2026 2:00 PM,HAVELLS,Largecap,Consumer Discretionary
+12-05-2026 2:00 PM,RECLTD,Largecap,Financials
+12-05-2026 2:00 PM,BAJAJFINSV,Largecap,Financials
+12-05-2026 2:00 PM,INOXWIND,Midcap,Industrials
+12-05-2026 2:00 PM,ANGELONE,Largecap,Financials
+12-05-2026 2:00 PM,IRFC,Largecap,Financials
+12-05-2026 2:00 PM,KAYNES,Largecap,Consumer Discretionary
+12-05-2026 2:00 PM,JIOFIN,Largecap,Financials
+12-05-2026 2:00 PM,WAAREEENER,Largecap,Industrials
+12-05-2026 2:15 PM,UPL,Largecap,Chemicals
+12-05-2026 2:15 PM,OFSS,Largecap,I.T
+12-05-2026 2:15 PM,POWERGRID,Largecap,Power & Utilities
+12-05-2026 2:15 PM,MUTHOOTFIN,Largecap,Financials
+12-05-2026 2:15 PM,JIOFIN,Largecap,Financials
+12-05-2026 2:30 PM,RELIANCE,Largecap,Energy
+12-05-2026 2:30 PM,LT,Largecap,Realty
+12-05-2026 2:30 PM,ULTRACEMCO,Largecap,Building Materials
+12-05-2026 2:45 PM,BEL,Largecap,Aerospace & Defence
+12-05-2026 2:45 PM,RELIANCE,Largecap,Energy
+12-05-2026 2:45 PM,TATAELXSI,Largecap,I.T
+12-05-2026 2:45 PM,LT,Largecap,Realty
+12-05-2026 2:45 PM,PHOENIXLTD,Largecap,Realty
+12-05-2026 2:45 PM,WIPRO,Largecap,I.T
+12-05-2026 2:45 PM,UPL,Largecap,Chemicals
+12-05-2026 2:45 PM,HAVELLS,Largecap,Consumer Discretionary
+12-05-2026 2:45 PM,ULTRACEMCO,Largecap,Building Materials
+12-05-2026 2:45 PM,TECHM,Largecap,I.T
+12-05-2026 2:45 PM,NAUKRI,Largecap,I.T
+12-05-2026 2:45 PM,DLF,Largecap,Realty
+12-05-2026 2:45 PM,INOXWIND,Midcap,Industrials
+12-05-2026 2:45 PM,TIINDIA,Largecap,Industrials
+12-05-2026 2:45 PM,RVNL,Largecap,Realty
+12-05-2026 2:45 PM,SBICARD,Largecap,Financials
+12-05-2026 2:45 PM,ANGELONE,Largecap,Financials
+12-05-2026 2:45 PM,IRFC,Largecap,Financials
+12-05-2026 2:45 PM,KAYNES,Largecap,Consumer Discretionary
+12-05-2026 2:45 PM,IREDA,Largecap,Financials
+12-05-2026 3:00 PM,BAJFINANCE,Largecap,Financials
+12-05-2026 3:00 PM,BEL,Largecap,Aerospace & Defence
+12-05-2026 3:00 PM,BLUESTARCO,Largecap,Consumer Discretionary
+12-05-2026 3:00 PM,TITAN,Largecap,Consumer Discretionary
+12-05-2026 3:00 PM,TRENT,Largecap,Consumer Discretionary
+12-05-2026 3:00 PM,RELIANCE,Largecap,Energy
+12-05-2026 3:00 PM,TATAPOWER,Largecap,Power & Utilities
+12-05-2026 3:00 PM,TATAELXSI,Largecap,I.T
+12-05-2026 3:00 PM,LT,Largecap,Realty
+12-05-2026 3:00 PM,BPCL,Largecap,Energy
+12-05-2026 3:00 PM,VOLTAS,Largecap,Consumer Discretionary
+12-05-2026 3:00 PM,BRITANNIA,Largecap,FMCG
+12-05-2026 3:00 PM,EICHERMOT,Largecap,Auto
+12-05-2026 3:00 PM,WIPRO,Largecap,I.T
+12-05-2026 3:00 PM,SUPREMEIND,Largecap,Plastic products
+12-05-2026 3:00 PM,HAVELLS,Largecap,Consumer Discretionary
+12-05-2026 3:00 PM,GVT&D,Largecap,Industrials
+12-05-2026 3:00 PM,IOC,Largecap,Energy
+12-05-2026 3:00 PM,GAIL,Largecap,Energy
+12-05-2026 3:00 PM,ICICIBANK,Largecap,Bank
+12-05-2026 3:00 PM,PNB,Largecap,Bank
+12-05-2026 3:00 PM,OFSS,Largecap,I.T
+12-05-2026 3:00 PM,PETRONET,Largecap,Energy
+12-05-2026 3:00 PM,ULTRACEMCO,Largecap,Building Materials
+12-05-2026 3:00 PM,TECHM,Largecap,I.T
+12-05-2026 3:00 PM,INDIANB,Largecap,Bank
+12-05-2026 3:00 PM,DLF,Largecap,Realty
+12-05-2026 3:00 PM,BAJAJFINSV,Largecap,Financials
+12-05-2026 3:00 PM,NHPC,Largecap,Power & Utilities
+12-05-2026 3:00 PM,GODREJPROP,Largecap,Realty
+12-05-2026 3:00 PM,PGEL,Midcap,Consumer Discretionary
+12-05-2026 3:00 PM,INOXWIND,Midcap,Industrials
+12-05-2026 3:00 PM,CDSL,Largecap,Financials
+12-05-2026 3:00 PM,COCHINSHIP,Largecap,Aerospace & Defence
+12-05-2026 3:00 PM,TIINDIA,Largecap,Industrials
+12-05-2026 3:00 PM,HDFCAMC,Largecap,Financials
+12-05-2026 3:00 PM,RVNL,Largecap,Realty
+12-05-2026 3:00 PM,SBICARD,Largecap,Financials
+12-05-2026 3:00 PM,MAZDOCK,Largecap,Aerospace & Defence
+12-05-2026 3:00 PM,IRFC,Largecap,Financials
+12-05-2026 3:00 PM,KALYANKJIL,Largecap,Consumer Discretionary
+12-05-2026 3:00 PM,LODHA,Largecap,Realty
+12-05-2026 3:00 PM,KAYNES,Largecap,Consumer Discretionary
+12-05-2026 3:00 PM,KFINTECH,Midcap,Financials
+12-05-2026 3:00 PM,JIOFIN,Largecap,Financials
+12-05-2026 3:00 PM,IREDA,Largecap,Financials
+12-05-2026 3:00 PM,SWIGGY,Largecap,I.T
+12-05-2026 3:15 PM,SUPREMEIND,Largecap,Plastic products
+12-05-2026 3:15 PM,PRESTIGE,Largecap,Realty
+13-05-2026 9:15 am,RELIANCE,Largecap,Energy
+13-05-2026 9:15 am,FEDERALBNK,Largecap,Bank
+13-05-2026 9:15 am,EICHERMOT,Largecap,Auto
+13-05-2026 9:15 am,PNB,Largecap,Bank
+13-05-2026 9:15 am,ULTRACEMCO,Largecap,Building Materials
+13-05-2026 9:15 am,NAUKRI,Largecap,I.T
+13-05-2026 9:15 am,INDIANB,Largecap,Bank
+13-05-2026 9:15 am,POWERGRID,Largecap,Power & Utilities
+13-05-2026 9:15 am,LTM,Largecap,I.T
+13-05-2026 9:15 am,KALYANKJIL,Largecap,Consumer Discretionary
+13-05-2026 9:15 am,WAAREEENER,Largecap,Industrials
+13-05-2026 9:30 am,ASHOKLEY,Largecap,Auto
+13-05-2026 9:30 am,EICHERMOT,Largecap,Auto
+13-05-2026 9:30 am,HCLTECH,Largecap,I.T
+13-05-2026 9:30 am,PNB,Largecap,Bank
+13-05-2026 9:30 am,UNIONBANK,Largecap,Bank
+13-05-2026 9:30 am,PETRONET,Largecap,Energy
+13-05-2026 9:30 am,NAUKRI,Largecap,I.T
+13-05-2026 9:30 am,INDIANB,Largecap,Bank
+13-05-2026 9:30 am,POWERGRID,Largecap,Power & Utilities
+13-05-2026 9:30 am,JSWENERGY,Largecap,Power & Utilities
+13-05-2026 9:30 am,PERSISTENT,Largecap,I.T
+13-05-2026 9:30 am,LTM,Largecap,I.T
+13-05-2026 9:30 am,KFINTECH,Midcap,Financials
+13-05-2026 9:30 am,WAAREEENER,Largecap,Industrials
+13-05-2026 9:45 am,FEDERALBNK,Largecap,Bank
+13-05-2026 9:45 am,EICHERMOT,Largecap,Auto
+13-05-2026 9:45 am,TVSMOTOR,Largecap,Auto
+13-05-2026 9:45 am,TECHM,Largecap,I.T
+13-05-2026 10:45 am,POWERGRID,Largecap,Power & Utilities
+13-05-2026 10:45 am,OBEROIRLTY,Largecap,Realty
+13-05-2026 11:00 am,ASHOKLEY,Largecap,Auto
+13-05-2026 11:00 am,KFINTECH,Midcap,Financials
+13-05-2026 11:45 am,TCS,Largecap,I.T
+13-05-2026 2:30 pm,INFY,Largecap,I.T
+13-05-2026 3:00 pm,HEROMOTOCO,Largecap,Auto
+13-05-2026 3:00 pm,ASHOKLEY,Largecap,Auto
+13-05-2026 3:00 pm,VOLTAS,Largecap,Consumer Discretionary
+13-05-2026 3:00 pm,TCS,Largecap,I.T
+13-05-2026 3:00 pm,BAJAJFINSV,Largecap,Financials
+13-05-2026 3:00 pm,PRESTIGE,Largecap,Realty
+13-05-2026 3:00 pm,KFINTECH,Midcap,Financials
+13-05-2026 3:15 pm,AUBANK,Largecap,Bank
+14-05-2026 9:15 am,INFY,Largecap,I.T
+14-05-2026 9:15 am,HCLTECH,Largecap,I.T
+14-05-2026 9:15 am,TVSMOTOR,Largecap,Auto
+14-05-2026 9:15 am,TCS,Largecap,I.T
+14-05-2026 9:15 am,TECHM,Largecap,I.T
+14-05-2026 9:15 am,PERSISTENT,Largecap,I.T
+14-05-2026 9:15 am,PGEL,Midcap,Consumer Discretionary
+14-05-2026 9:15 am,LTM,Largecap,I.T
+14-05-2026 9:15 am,TIINDIA,Largecap,Industrials
+14-05-2026 9:15 am,KPITTECH,Largecap,I.T
+14-05-2026 9:15 am,KAYNES,Largecap,Consumer Discretionary
+14-05-2026 9:30 am,INFY,Largecap,I.T
+14-05-2026 9:30 am,ASHOKLEY,Largecap,Auto
+14-05-2026 9:30 am,TVSMOTOR,Largecap,Auto
+14-05-2026 9:30 am,DLF,Largecap,Realty
+14-05-2026 9:30 am,PERSISTENT,Largecap,I.T
+14-05-2026 9:30 am,PGEL,Midcap,Consumer Discretionary
+14-05-2026 9:30 am,LTM,Largecap,I.T
+14-05-2026 9:30 am,TIINDIA,Largecap,Industrials
+14-05-2026 9:30 am,LODHA,Largecap,Realty
+14-05-2026 9:30 am,KAYNES,Largecap,Consumer Discretionary
+14-05-2026 9:30 am,KFINTECH,Midcap,Financials
+14-05-2026 9:45 am,ASHOKLEY,Largecap,Auto
+14-05-2026 9:45 am,HCLTECH,Largecap,I.T
+14-05-2026 9:45 am,TVSMOTOR,Largecap,Auto
+14-05-2026 9:45 am,TECHM,Largecap,I.T
+14-05-2026 9:45 am,DLF,Largecap,Realty
+14-05-2026 9:45 am,PERSISTENT,Largecap,I.T
+14-05-2026 9:45 am,PGEL,Midcap,Consumer Discretionary
+14-05-2026 9:45 am,COCHINSHIP,Largecap,Aerospace & Defence
+14-05-2026 9:45 am,TIINDIA,Largecap,Industrials
+14-05-2026 9:45 am,LODHA,Largecap,Realty
+14-05-2026 9:45 am,KFINTECH,Midcap,Financials
+14-05-2026 9:45 am,WAAREEENER,Largecap,Industrials
+14-05-2026 9:45 am,VMM,Largecap,Consumer Discretionary
+14-05-2026 10:00 am,DLF,Largecap,Realty
+14-05-2026 10:00 am,PERSISTENT,Largecap,I.T
+14-05-2026 10:00 am,LTM,Largecap,I.T
+14-05-2026 10:15 am,HCLTECH,Largecap,I.T
+14-05-2026 10:15 am,PERSISTENT,Largecap,I.T
+14-05-2026 10:30 am,PERSISTENT,Largecap,I.T
+14-05-2026 10:45 am,INFY,Largecap,I.T
+14-05-2026 10:45 am,MPHASIS,Largecap,I.T
+14-05-2026 10:45 am,AXISBANK,Largecap,Bank
+14-05-2026 10:45 am,HCLTECH,Largecap,I.T
+14-05-2026 10:45 am,CANBK,Largecap,Bank
+14-05-2026 10:45 am,TECHM,Largecap,I.T
+14-05-2026 10:45 am,DLF,Largecap,Realty
+14-05-2026 10:45 am,PERSISTENT,Largecap,I.T
+14-05-2026 10:45 am,DALBHARAT,Largecap,Building Materials
+14-05-2026 10:45 am,IDFCFIRSTB,Largecap,Bank
+14-05-2026 10:45 am,LTM,Largecap,I.T
+14-05-2026 10:45 am,KFINTECH,Midcap,Financials
+14-05-2026 10:45 am,VMM,Largecap,Consumer Discretionary
+14-05-2026 11:00 am,INFY,Largecap,I.T
+14-05-2026 11:00 am,LICHSGFIN,Largecap,Financials
+14-05-2026 11:00 am,BAJAJFINSV,Largecap,Financials
+14-05-2026 11:00 am,KFINTECH,Midcap,Financials
+14-05-2026 11:15 am,VMM,Largecap,Consumer Discretionary
+14-05-2026 12:00 pm,HCLTECH,Largecap,I.T
+14-05-2026 12:00 pm,VMM,Largecap,Consumer Discretionary
+14-05-2026 12:45 pm,INFY,Largecap,I.T
+14-05-2026 1:00 pm,KAYNES,Largecap,Consumer Discretionary
+14-05-2026 1:00 pm,VMM,Largecap,Consumer Discretionary
+14-05-2026 1:15 pm,NESTLEIND,Largecap,FMCG
+15-05-2026 9:15 am,RELIANCE,Largecap,Energy
+15-05-2026 9:15 am,BDL,Largecap,Aerospace & Defence
+15-05-2026 9:15 am,KAYNES,Largecap,Consumer Discretionary
+15-05-2026 9:30 am,RELIANCE,Largecap,Energy
+15-05-2026 9:30 am,IOC,Largecap,Energy
+15-05-2026 9:30 am,IRFC,Largecap,Financials
+15-05-2026 10:00 am,BPCL,Largecap,Energy
+15-05-2026 10:00 am,PETRONET,Largecap,Energy
+15-05-2026 10:15 am,SONACOMS,Largecap,Auto
+15-05-2026 11:00 am,BPCL,Largecap,Energy
+15-05-2026 11:00 am,IOC,Largecap,Energy
+15-05-2026 11:00 am,PETRONET,Largecap,Energy
+15-05-2026 11:00 am,IDFCFIRSTB,Largecap,Bank
+15-05-2026 11:15 am,BPCL,Largecap,Energy
+15-05-2026 11:15 am,IOC,Largecap,Energy
+15-05-2026 11:45 am,MUTHOOTFIN,Largecap,Financials
+15-05-2026 12:15 pm,MUTHOOTFIN,Largecap,Financials
+15-05-2026 1:45 pm,IOC,Largecap,Energy
+15-05-2026 2:15 pm,PETRONET,Largecap,Energy
+15-05-2026 2:15 pm,COCHINSHIP,Largecap,Aerospace & Defence
+15-05-2026 2:45 pm,RELIANCE,Largecap,Energy
+15-05-2026 2:45 pm,VOLTAS,Largecap,Consumer Discretionary
+15-05-2026 2:45 pm,NESTLEIND,Largecap,FMCG
+15-05-2026 2:45 pm,PETRONET,Largecap,Energy
+15-05-2026 2:45 pm,ULTRACEMCO,Largecap,Building Materials
+15-05-2026 2:45 pm,LODHA,Largecap,Realty
+15-05-2026 3:00 pm,VOLTAS,Largecap,Consumer Discretionary
+15-05-2026 3:00 pm,PNB,Largecap,Bank
+15-05-2026 3:00 pm,LODHA,Largecap,Realty
+15-05-2026 3:00 pm,KFINTECH,Midcap,Financials
+15-05-2026 3:00 pm,WAAREEENER,Largecap,Industrials
+15-05-2026 3:15 pm,LICHSGFIN,Largecap,Financials
+15-05-2026 3:15 pm,PRESTIGE,Largecap,Realty
+15-05-2026 3:15 pm,DALBHARAT,Largecap,Building Materials
+15-05-2026 3:15 pm,BANDHANBNK,Largecap,Bank
+15-05-2026 3:15 pm,IRFC,Largecap,Financials
+15-05-2026 3:15 pm,LODHA,Largecap,Realty
+18-05-2026 9:15 am,EXIDEIND,Largecap,Auto
+18-05-2026 9:15 am,SBIN,Largecap,Bank
+18-05-2026 9:15 am,TATASTEEL,Largecap,Metals & Mining
+18-05-2026 9:15 am,M&M,Largecap,Auto
+18-05-2026 9:15 am,CHOLAFIN,Largecap,Financials
+18-05-2026 9:15 am,CONCOR,Largecap,Transportation
+18-05-2026 9:15 am,JINDALSTEL,Largecap,Metals & Mining
+18-05-2026 9:15 am,UNIONBANK,Largecap,Bank
+18-05-2026 9:15 am,PFC,Largecap,Financials
+18-05-2026 9:15 am,RECLTD,Largecap,Financials
+18-05-2026 9:15 am,LTF,Largecap,Financials
+18-05-2026 9:15 am,PGEL,Midcap,Consumer Discretionary
+18-05-2026 9:15 am,INOXWIND,Midcap,Industrials
+18-05-2026 9:15 am,ICICIPRULI,Largecap,Financials
+18-05-2026 9:15 am,COCHINSHIP,Largecap,Aerospace & Defence
+18-05-2026 9:15 am,BDL,Largecap,Aerospace & Defence
+18-05-2026 9:15 am,HAL,Largecap,Aerospace & Defence
+18-05-2026 9:15 am,RVNL,Largecap,Realty
+18-05-2026 9:15 am,SBICARD,Largecap,Financials
+18-05-2026 9:15 am,IRFC,Largecap,Financials
+18-05-2026 9:15 am,KALYANKJIL,Largecap,Consumer Discretionary
+18-05-2026 9:15 am,SWIGGY,Largecap,I.T
+18-05-2026 9:30 am,JINDALSTEL,Largecap,Metals & Mining
+18-05-2026 9:30 am,PFC,Largecap,Financials
+18-05-2026 9:30 am,RECLTD,Largecap,Financials
+18-05-2026 9:30 am,PGEL,Midcap,Consumer Discretionary
+18-05-2026 9:30 am,COCHINSHIP,Largecap,Aerospace & Defence
+18-05-2026 9:30 am,AMBER,Largecap,Consumer Discretionary
+18-05-2026 9:30 am,BDL,Largecap,Aerospace & Defence
+18-05-2026 9:30 am,HAL,Largecap,Aerospace & Defence
+18-05-2026 9:30 am,RVNL,Largecap,Realty
+18-05-2026 9:30 am,WAAREEENER,Largecap,Industrials
+18-05-2026 9:45 am,EXIDEIND,Largecap,Auto
+18-05-2026 9:45 am,SBIN,Largecap,Bank
+18-05-2026 9:45 am,TATASTEEL,Largecap,Metals & Mining
+18-05-2026 9:45 am,CONCOR,Largecap,Transportation
+18-05-2026 9:45 am,UNIONBANK,Largecap,Bank
+18-05-2026 9:45 am,POWERGRID,Largecap,Power & Utilities
+18-05-2026 9:45 am,RECLTD,Largecap,Financials
+18-05-2026 9:45 am,PGEL,Midcap,Consumer Discretionary
+18-05-2026 9:45 am,INOXWIND,Midcap,Industrials
+18-05-2026 9:45 am,AMBER,Largecap,Consumer Discretionary
+18-05-2026 9:45 am,BDL,Largecap,Aerospace & Defence
+18-05-2026 9:45 am,HAL,Largecap,Aerospace & Defence
+18-05-2026 9:45 am,RVNL,Largecap,Realty
+18-05-2026 9:45 am,SBICARD,Largecap,Financials
+18-05-2026 9:45 am,IRFC,Largecap,Financials
+18-05-2026 9:45 am,WAAREEENER,Largecap,Industrials
+18-05-2026 10:00 am,PGEL,Midcap,Consumer Discretionary
+18-05-2026 10:00 am,AMBER,Largecap,Consumer Discretionary
+18-05-2026 10:00 am,KALYANKJIL,Largecap,Consumer Discretionary
+18-05-2026 10:00 am,WAAREEENER,Largecap,Industrials
+18-05-2026 10:15 am,CONCOR,Largecap,Transportation
+18-05-2026 10:15 am,RECLTD,Largecap,Financials
+18-05-2026 10:15 am,PGEL,Midcap,Consumer Discretionary
+18-05-2026 10:15 am,INOXWIND,Midcap,Industrials
+18-05-2026 10:15 am,AMBER,Largecap,Consumer Discretionary
+18-05-2026 10:15 am,RVNL,Largecap,Realty
+18-05-2026 10:15 am,IRFC,Largecap,Financials
+18-05-2026 10:30 am,CHOLAFIN,Largecap,Financials
+18-05-2026 10:30 am,POWERGRID,Largecap,Power & Utilities
+18-05-2026 10:45 am,DELHIVERY,Largecap,Transportation
+18-05-2026 11:45 am,LTF,Largecap,Financials
+18-05-2026 12:15 pm,TVSMOTOR,Largecap,Auto
+18-05-2026 12:45 pm,TVSMOTOR,Largecap,Auto
+18-05-2026 1:00 pm,TVSMOTOR,Largecap,Auto
+18-05-2026 2:15 pm,TVSMOTOR,Largecap,Auto
+18-05-2026 2:30 pm,TVSMOTOR,Largecap,Auto
+18-05-2026 3:15 pm,NTPC,Largecap,Power & Utilities
+19-05-2026 9:30 am,DMART,Largecap,Consumer Discretionary
+19-05-2026 9:45 am,DMART,Largecap,Consumer Discretionary
+19-05-2026 12:15 pm,DMART,Largecap,Consumer Discretionary
+19-05-2026 2:45 pm,DABUR,Largecap,FMCG
+19-05-2026 3:15 pm,RVNL,Largecap,Realty
+20-05-2026 9:15 am,DABUR,Largecap,FMCG
+20-05-2026 9:15 am,TATASTEEL,Largecap,Metals & Mining
+20-05-2026 9:15 am,M&M,Largecap,Auto
+20-05-2026 9:15 am,BOSCHLTD,Largecap,Auto
+20-05-2026 9:15 am,HINDUNILVR,Largecap,FMCG
+20-05-2026 9:15 am,PIIND,Largecap,Chemicals
+20-05-2026 9:15 am,DMART,Largecap,Consumer Discretionary
+20-05-2026 9:15 am,RVNL,Largecap,Realty
+20-05-2026 10:00 am,DMART,Largecap,Consumer Discretionary
+20-05-2026 10:00 am,RVNL,Largecap,Realty
+20-05-2026 11:00 am,LTF,Largecap,Financials
+20-05-2026 12:00 pm,DMART,Largecap,Consumer Discretionary
+21-05-2026 9:15 am,BOSCHLTD,Largecap,Auto
+21-05-2026 9:30 am,BOSCHLTD,Largecap,Auto
+21-05-2026 9:30 am,PIIND,Largecap,Chemicals
+21-05-2026 9:45 am,BOSCHLTD,Largecap,Auto
+21-05-2026 10:00 am,BOSCHLTD,Largecap,Auto
+21-05-2026 10:30 am,BOSCHLTD,Largecap,Auto
+21-05-2026 10:30 am,HINDUNILVR,Largecap,FMCG
+21-05-2026 10:30 am,PIIND,Largecap,Chemicals
+21-05-2026 10:45 am,BOSCHLTD,Largecap,Auto
+21-05-2026 10:45 am,HINDUNILVR,Largecap,FMCG
+21-05-2026 10:45 am,PIIND,Largecap,Chemicals
+21-05-2026 11:15 am,HINDUNILVR,Largecap,FMCG
+21-05-2026 11:15 am,PIIND,Largecap,Chemicals
+21-05-2026 11:45 am,PIIND,Largecap,Chemicals
+21-05-2026 12:00 pm,PIIND,Largecap,Chemicals
+21-05-2026 12:15 pm,PIIND,Largecap,Chemicals
+21-05-2026 12:30 pm,PIIND,Largecap,Chemicals
+21-05-2026 12:45 pm,PIIND,Largecap,Chemicals
+21-05-2026 12:45 pm,SWIGGY,Largecap,I.T
+21-05-2026 1:00 pm,PIIND,Largecap,Chemicals
+21-05-2026 1:00 pm,SWIGGY,Largecap,I.T
+21-05-2026 1:15 pm,PIIND,Largecap,Chemicals
+21-05-2026 1:15 pm,LTF,Largecap,Financials
+21-05-2026 1:30 pm,LTF,Largecap,Financials
+21-05-2026 2:15 pm,JINDALSTEL,Largecap,Metals & Mining
+21-05-2026 2:15 pm,LTF,Largecap,Financials
+21-05-2026 3:00 pm,HINDUNILVR,Largecap,FMCG
+22-05-2026 9:30 am,CAMS,Midcap,Financials
+22-05-2026 10:00 am,POWERGRID,Largecap,Power & Utilities
+22-05-2026 10:15 am,AUROPHARMA,Largecap,Healthcare
+22-05-2026 10:15 am,POWERGRID,Largecap,Power & Utilities
+22-05-2026 11:30 am,AUROPHARMA,Largecap,Healthcare
+22-05-2026 11:30 am,CAMS,Midcap,Financials
+22-05-2026 1:00 pm,AUROPHARMA,Largecap,Healthcare
+22-05-2026 2:30 pm,INOXWIND,Midcap,Industrials
+22-05-2026 2:45 pm,ALKEM,Largecap,Healthcare
+25-05-2026 9:15 am,ONGC,Largecap,Energy
+25-05-2026 9:15 am,MARICO,Largecap,FMCG
+25-05-2026 9:30 am,COLPAL,Largecap,FMCG
+25-05-2026 9:30 am,MARICO,Largecap,FMCG
+25-05-2026 12:00 pm,DMART,Largecap,Consumer Discretionary
+25-05-2026 12:00 pm,MANKIND,Largecap,Healthcare
+25-05-2026 12:45 pm,BLUESTARCO,Largecap,Consumer Discretionary
+25-05-2026 12:45 pm,TATACONSUM,Largecap,FMCG
+26-05-2026 9:15 am,BLUESTARCO,Largecap,Consumer Discretionary
+26-05-2026 9:15 am,CROMPTON,Midcap,Consumer Discretionary
+26-05-2026 9:15 am,MAXHEALTH,Largecap,Healthcare
+26-05-2026 9:15 am,MANKIND,Largecap,Healthcare
+26-05-2026 9:30 am,COLPAL,Largecap,FMCG
+26-05-2026 10:15 am,COLPAL,Largecap,FMCG
+26-05-2026 10:15 am,SUNPHARMA,Largecap,Healthcare
+26-05-2026 11:00 am,CONCOR,Largecap,Transportation
+26-05-2026 11:15 am,CONCOR,Largecap,Transportation
+26-05-2026 12:15 pm,JUBLFOOD,Largecap,Consumer Discretionary
+26-05-2026 12:45 pm,MANKIND,Largecap,Healthcare
+26-05-2026 2:00 pm,DMART,Largecap,Consumer Discretionary
+26-05-2026 2:00 pm,RVNL,Largecap,Realty
+26-05-2026 2:15 pm,CONCOR,Largecap,Transportation
+26-05-2026 2:30 pm,GODFRYPHLP,Largecap,FMCG
+26-05-2026 2:30 pm,RVNL,Largecap,Realty
+26-05-2026 3:00 pm,POWERGRID,Largecap,Power & Utilities
+26-05-2026 3:15 pm,MANKIND,Largecap,Healthcare
+27-05-2026 9:15 am,ONGC,Largecap,Energy
+27-05-2026 9:15 am,ITC,Largecap,FMCG
+27-05-2026 9:15 am,RVNL,Largecap,Realty
+27-05-2026 9:30 am,ITC,Largecap,FMCG
+27-05-2026 9:30 am,CONCOR,Largecap,Transportation
+27-05-2026 9:30 am,RVNL,Largecap,Realty
+27-05-2026 9:45 am,HDFCBANK,Largecap,Bank
+27-05-2026 9:45 am,ITC,Largecap,FMCG
+27-05-2026 9:45 am,PFC,Largecap,Financials
+27-05-2026 10:15 am,MCX,Largecap,Financials
+27-05-2026 11:00 am,MCX,Largecap,Financials
+27-05-2026 11:15 am,INOXWIND,Midcap,Industrials
+27-05-2026 11:15 am,RVNL,Largecap,Realty
+27-05-2026 11:45 am,INOXWIND,Midcap,Industrials
+27-05-2026 11:45 am,RVNL,Largecap,Realty
+27-05-2026 11:45 am,MAXHEALTH,Largecap,Healthcare
+27-05-2026 12:00 pm,ITC,Largecap,FMCG
+27-05-2026 12:00 pm,FORTIS,Largecap,Healthcare
+27-05-2026 12:00 pm,MCX,Largecap,Financials
+27-05-2026 12:15 pm,HDFCBANK,Largecap,Bank
+27-05-2026 12:15 pm,MCX,Largecap,Financials
+27-05-2026 12:15 pm,INOXWIND,Midcap,Industrials
+27-05-2026 12:30 pm,CONCOR,Largecap,Transportation
+27-05-2026 12:30 pm,SBILIFE,Largecap,Financials
+27-05-2026 12:45 pm,HDFCBANK,Largecap,Bank
+27-05-2026 12:45 pm,BDL,Largecap,Aerospace & Defence
+27-05-2026 1:00 pm,HDFCBANK,Largecap,Bank
+27-05-2026 1:00 pm,BDL,Largecap,Aerospace & Defence
+27-05-2026 1:30 pm,ONGC,Largecap,Energy
+27-05-2026 1:30 pm,NYKAA,Largecap,I.T
+27-05-2026 2:00 pm,MCX,Largecap,Financials
+27-05-2026 2:30 pm,MCX,Largecap,Financials
+27-05-2026 2:30 pm,HDFCLIFE,Largecap,Financials
+27-05-2026 2:45 pm,HDFCBANK,Largecap,Bank
+27-05-2026 2:45 pm,AUROPHARMA,Largecap,Healthcare
+27-05-2026 2:45 pm,MCX,Largecap,Financials
+27-05-2026 2:45 pm,BDL,Largecap,Aerospace & Defence
+27-05-2026 3:00 pm,MCX,Largecap,Financials
+27-05-2026 3:00 pm,BDL,Largecap,Aerospace & Defence
+27-05-2026 3:15 pm,ONGC,Largecap,Energy
+27-05-2026 3:15 pm,AUROPHARMA,Largecap,Healthcare
+27-05-2026 3:15 pm,PNBHOUSING,Largecap,Financials
+29-05-2026 9:15 am,BEL,Largecap,Aerospace & Defence
+29-05-2026 9:15 am,ONGC,Largecap,Energy
+29-05-2026 9:15 am,ITC,Largecap,FMCG
+29-05-2026 9:15 am,BHARTIARTL,Largecap,Telecom-Service
+29-05-2026 9:15 am,OIL,Largecap,Energy
+29-05-2026 9:15 am,MCX,Largecap,Financials
+29-05-2026 9:15 am,COCHINSHIP,Largecap,Aerospace & Defence
+29-05-2026 9:15 am,SBILIFE,Largecap,Financials
+29-05-2026 9:15 am,HDFCLIFE,Largecap,Financials
+29-05-2026 9:15 am,BDL,Largecap,Aerospace & Defence
+29-05-2026 9:15 am,HAL,Largecap,Aerospace & Defence
+29-05-2026 9:30 am,BEL,Largecap,Aerospace & Defence
+29-05-2026 9:30 am,M&M,Largecap,Auto
+29-05-2026 9:30 am,BRITANNIA,Largecap,FMCG
+29-05-2026 9:30 am,ITC,Largecap,FMCG
+29-05-2026 9:30 am,MCX,Largecap,Financials
+29-05-2026 9:30 am,ICICIPRULI,Largecap,Financials
+29-05-2026 9:30 am,COCHINSHIP,Largecap,Aerospace & Defence
+29-05-2026 9:45 am,APLAPOLLO,Largecap,Industrials
+29-05-2026 10:00 am,SBILIFE,Largecap,Financials
+29-05-2026 10:15 am,RELIANCE,Largecap,Energy
+29-05-2026 10:15 am,PNBHOUSING,Largecap,Financials
+29-05-2026 10:15 am,SBILIFE,Largecap,Financials
+29-05-2026 10:15 am,NYKAA,Largecap,I.T
+29-05-2026 10:45 am,RELIANCE,Largecap,Energy
+29-05-2026 11:00 am,SBILIFE,Largecap,Financials
+29-05-2026 11:15 am,FORTIS,Largecap,Healthcare
+29-05-2026 11:15 am,PNBHOUSING,Largecap,Financials
+29-05-2026 11:30 am,RELIANCE,Largecap,Energy
+29-05-2026 11:30 am,M&M,Largecap,Auto
+29-05-2026 11:30 am,FORTIS,Largecap,Healthcare
+29-05-2026 11:30 am,APLAPOLLO,Largecap,Industrials
+29-05-2026 11:30 am,PNBHOUSING,Largecap,Financials
+29-05-2026 11:30 am,MAXHEALTH,Largecap,Healthcare
+29-05-2026 11:45 am,RELIANCE,Largecap,Energy
+29-05-2026 11:45 am,FORTIS,Largecap,Healthcare
+29-05-2026 12:00 pm,RVNL,Largecap,Realty
+29-05-2026 12:30 pm,MCX,Largecap,Financials
+29-05-2026 12:30 pm,RVNL,Largecap,Realty
+29-05-2026 12:45 pm,BLUESTARCO,Largecap,Consumer Discretionary
+29-05-2026 1:00 pm,BLUESTARCO,Largecap,Consumer Discretionary
+29-05-2026 1:00 pm,LICHSGFIN,Largecap,Financials
+29-05-2026 1:00 pm,RELIANCE,Largecap,Energy
+29-05-2026 1:00 pm,APLAPOLLO,Largecap,Industrials
+29-05-2026 1:00 pm,INOXWIND,Midcap,Industrials
+29-05-2026 1:00 pm,CROMPTON,Midcap,Consumer Discretionary
+29-05-2026 1:00 pm,ICICIPRULI,Largecap,Financials
+29-05-2026 1:00 pm,COCHINSHIP,Largecap,Aerospace & Defence
+29-05-2026 1:00 pm,HDFCLIFE,Largecap,Financials
+29-05-2026 1:00 pm,RVNL,Largecap,Realty
+29-05-2026 1:15 pm,BLUESTARCO,Largecap,Consumer Discretionary
+29-05-2026 1:15 pm,HAVELLS,Largecap,Consumer Discretionary
+29-05-2026 1:15 pm,CROMPTON,Midcap,Consumer Discretionary
+29-05-2026 1:15 pm,PNBHOUSING,Largecap,Financials
+29-05-2026 1:15 pm,RVNL,Largecap,Realty
+29-05-2026 1:15 pm,MAXHEALTH,Largecap,Healthcare
+29-05-2026 1:30 pm,PNBHOUSING,Largecap,Financials
+29-05-2026 1:45 pm,RVNL,Largecap,Realty
+29-05-2026 2:00 pm,ONGC,Largecap,Energy
+29-05-2026 2:00 pm,BRITANNIA,Largecap,FMCG
+29-05-2026 2:15 pm,FORTIS,Largecap,Healthcare
+29-05-2026 2:30 pm,ICICIPRULI,Largecap,Financials
+29-05-2026 2:45 pm,HEROMOTOCO,Largecap,Auto
+29-05-2026 2:45 pm,BRITANNIA,Largecap,FMCG
+29-05-2026 2:45 pm,SUNPHARMA,Largecap,Healthcare
+29-05-2026 2:45 pm,ICICIPRULI,Largecap,Financials
+29-05-2026 2:45 pm,PNBHOUSING,Largecap,Financials
+29-05-2026 3:00 pm,BEL,Largecap,Aerospace & Defence
+29-05-2026 3:00 pm,BLUESTARCO,Largecap,Consumer Discretionary
+29-05-2026 3:00 pm,TITAN,Largecap,Consumer Discretionary
+29-05-2026 3:00 pm,DRREDDY,Largecap,Healthcare
+29-05-2026 3:00 pm,GODFRYPHLP,Largecap,FMCG
+29-05-2026 3:00 pm,HDFCBANK,Largecap,Bank
+29-05-2026 3:00 pm,HEROMOTOCO,Largecap,Auto
+29-05-2026 3:00 pm,JSWSTEEL,Largecap,Metals & Mining
+29-05-2026 3:00 pm,LICHSGFIN,Largecap,Financials
+29-05-2026 3:00 pm,ONGC,Largecap,Energy
+29-05-2026 3:00 pm,RELIANCE,Largecap,Energy
+29-05-2026 3:00 pm,M&M,Largecap,Auto
+29-05-2026 3:00 pm,TATACONSUM,Largecap,FMCG
+29-05-2026 3:00 pm,BRITANNIA,Largecap,FMCG
+29-05-2026 3:00 pm,COLPAL,Largecap,FMCG
+29-05-2026 3:00 pm,ITC,Largecap,FMCG
+29-05-2026 3:00 pm,HAVELLS,Largecap,Consumer Discretionary
+29-05-2026 3:00 pm,SUNPHARMA,Largecap,Healthcare
+29-05-2026 3:00 pm,AUROPHARMA,Largecap,Healthcare
+29-05-2026 3:00 pm,CONCOR,Largecap,Transportation
+29-05-2026 3:00 pm,UNITDSPR,Largecap,FMCG
+29-05-2026 3:00 pm,DIVISLAB,Largecap,Healthcare
+29-05-2026 3:00 pm,NTPC,Largecap,Power & Utilities
+29-05-2026 3:00 pm,FORTIS,Largecap,Healthcare
+29-05-2026 3:00 pm,POWERGRID,Largecap,Power & Utilities
+29-05-2026 3:00 pm,OIL,Largecap,Energy
+29-05-2026 3:00 pm,APLAPOLLO,Largecap,Industrials
+29-05-2026 3:00 pm,MCX,Largecap,Financials
+29-05-2026 3:00 pm,INOXWIND,Midcap,Industrials
+29-05-2026 3:00 pm,CROMPTON,Midcap,Consumer Discretionary
+29-05-2026 3:00 pm,ICICIPRULI,Largecap,Financials
+29-05-2026 3:00 pm,COCHINSHIP,Largecap,Aerospace & Defence
+29-05-2026 3:00 pm,SBILIFE,Largecap,Financials
+29-05-2026 3:00 pm,HDFCLIFE,Largecap,Financials
+29-05-2026 3:00 pm,HAL,Largecap,Aerospace & Defence
+29-05-2026 3:00 pm,MAXHEALTH,Largecap,Healthcare
+29-05-2026 3:00 pm,MANKIND,Largecap,Healthcare
+29-05-2026 3:15 pm,POWERGRID,Largecap,Power & Utilities
+29-05-2026 3:15 pm,MCX,Largecap,Financials
+29-05-2026 3:15 pm,CROMPTON,Midcap,Consumer Discretionary
+01-06-2026 9:15 AM,BEL,Largecap,Aerospace & Defence
+01-06-2026 9:15 AM,BLUESTARCO,Largecap,Consumer Discretionary
+01-06-2026 9:15 AM,DABUR,Largecap,FMCG
+01-06-2026 9:15 AM,BHEL,Largecap,Industrials
+01-06-2026 9:15 AM,ASHOKLEY,Largecap,Auto
+01-06-2026 9:15 AM,M&M,Largecap,Auto
+01-06-2026 9:15 AM,COLPAL,Largecap,FMCG
+01-06-2026 9:15 AM,GLENMARK,Largecap,Healthcare
+01-06-2026 9:15 AM,NTPC,Largecap,Power & Utilities
+01-06-2026 9:15 AM,APLAPOLLO,Largecap,Industrials
+01-06-2026 9:15 AM,INOXWIND,Midcap,Industrials
+01-06-2026 9:15 AM,PAYTM,Largecap,I.T
+01-06-2026 9:15 AM,DELHIVERY,Largecap,Transportation
+01-06-2026 9:30 AM,FORCEMOT,Largecap,Auto
+01-06-2026 9:30 AM,BLUESTARCO,Largecap,Consumer Discretionary
+01-06-2026 9:30 AM,BHEL,Largecap,Industrials
+01-06-2026 9:30 AM,M&M,Largecap,Auto
+01-06-2026 9:30 AM,GLENMARK,Largecap,Healthcare
+01-06-2026 9:30 AM,BSE,Largecap,Financials
+01-06-2026 9:30 AM,COCHINSHIP,Largecap,Aerospace & Defence
+01-06-2026 9:30 AM,PAYTM,Largecap,I.T
+01-06-2026 9:30 AM,DELHIVERY,Largecap,Transportation
+01-06-2026 9:45 AM,FORCEMOT,Largecap,Auto
+01-06-2026 9:45 AM,PIIND,Largecap,Chemicals
+01-06-2026 9:45 AM,COCHINSHIP,Largecap,Aerospace & Defence
+01-06-2026 9:45 AM,IRFC,Largecap,Financials
+01-06-2026 10:00 AM,CHOLAFIN,Largecap,Financials
+01-06-2026 10:00 AM,IRFC,Largecap,Financials
+01-06-2026 11:30 AM,BLUESTARCO,Largecap,Consumer Discretionary
+01-06-2026 11:45 AM,HINDZINC,Largecap,Metals & Mining
+01-06-2026 12:00 PM,M&M,Largecap,Auto
+01-06-2026 12:15 PM,ICICIPRULI,Largecap,Financials
+01-06-2026 12:15 PM,HDFCAMC,Largecap,Financials
+01-06-2026 1:45 PM,AMBUJACEM,Largecap,Building Materials
+01-06-2026 1:45 PM,ULTRACEMCO,Largecap,Building Materials
+01-06-2026 2:00 PM,AMBUJACEM,Largecap,Building Materials
+01-06-2026 2:00 PM,INOXWIND,Midcap,Industrials
+01-06-2026 2:15 PM,AMBUJACEM,Largecap,Building Materials
+01-06-2026 2:15 PM,ASHOKLEY,Largecap,Auto
+01-06-2026 2:45 PM,AMBUJACEM,Largecap,Building Materials
+01-06-2026 2:45 PM,ASHOKLEY,Largecap,Auto
+01-06-2026 2:45 PM,ITC,Largecap,FMCG
+01-06-2026 2:45 PM,APLAPOLLO,Largecap,Industrials
+01-06-2026 2:45 PM,IEX,Midcap,Financials
+01-06-2026 2:45 PM,DELHIVERY,Largecap,Transportation
+01-06-2026 3:00 PM,DABUR,Largecap,FMCG
+01-06-2026 3:00 PM,TRENT,Largecap,Consumer Discretionary
+01-06-2026 3:00 PM,BAJAJHLDNG,Largecap,Financials
+01-06-2026 3:00 PM,BRITANNIA,Largecap,FMCG
+01-06-2026 3:00 PM,COLPAL,Largecap,FMCG
+01-06-2026 3:00 PM,HAVELLS,Largecap,Consumer Discretionary
+01-06-2026 3:00 PM,UNITDSPR,Largecap,FMCG
+01-06-2026 3:00 PM,IEX,Midcap,Financials
+01-06-2026 3:15 PM,PATANJALI,Largecap,FMCG
+01-06-2026 3:15 PM,AMBUJACEM,Largecap,Building Materials
+01-06-2026 3:15 PM,BAJAJHLDNG,Largecap,Financials
+01-06-2026 3:15 PM,ITC,Largecap,FMCG
+01-06-2026 3:15 PM,HAVELLS,Largecap,Consumer Discretionary
+01-06-2026 3:15 PM,MARICO,Largecap,FMCG
+01-06-2026 3:15 PM,GODREJCP,Largecap,FMCG
+01-06-2026 3:15 PM,POWERGRID,Largecap,Power & Utilities
+01-06-2026 3:15 PM,MUTHOOTFIN,Largecap,Financials
+01-06-2026 3:15 PM,HAL,Largecap,Aerospace & Defence
+02-06-2026 9:15 AM,FORCEMOT,Largecap,Auto
+02-06-2026 9:15 AM,DRREDDY,Largecap,Healthcare
+02-06-2026 9:15 AM,PATANJALI,Largecap,FMCG
+02-06-2026 9:15 AM,AMBUJACEM,Largecap,Building Materials
+02-06-2026 9:15 AM,BRITANNIA,Largecap,FMCG
+02-06-2026 9:15 AM,GODREJCP,Largecap,FMCG
+02-06-2026 9:15 AM,ULTRACEMCO,Largecap,Building Materials
+02-06-2026 9:15 AM,NTPC,Largecap,Power & Utilities
+02-06-2026 9:15 AM,BAJAJFINSV,Largecap,Financials
+02-06-2026 9:15 AM,NHPC,Largecap,Power & Utilities
+02-06-2026 9:15 AM,MCX,Largecap,Financials
+02-06-2026 9:15 AM,PNBHOUSING,Largecap,Financials
+02-06-2026 9:15 AM,BSE,Largecap,Financials
+02-06-2026 9:15 AM,IEX,Midcap,Financials
+02-06-2026 9:15 AM,HDFCLIFE,Largecap,Financials
+02-06-2026 9:15 AM,HAL,Largecap,Aerospace & Defence
+02-06-2026 9:15 AM,HDFCAMC,Largecap,Financials
+02-06-2026 9:15 AM,RVNL,Largecap,Realty
+02-06-2026 9:15 AM,360ONE,Largecap,Financials
+02-06-2026 9:15 AM,SBICARD,Largecap,Financials
+02-06-2026 9:15 AM,POLICYBZR,Largecap,I.T
+02-06-2026 9:15 AM,PAYTM,Largecap,I.T
+02-06-2026 9:15 AM,IREDA,Largecap,Financials
+02-06-2026 9:30 AM,FORCEMOT,Largecap,Auto
+02-06-2026 9:30 AM,BAJAJHLDNG,Largecap,Financials
+02-06-2026 9:30 AM,NTPC,Largecap,Power & Utilities
+02-06-2026 9:30 AM,BSE,Largecap,Financials
+02-06-2026 9:30 AM,RVNL,Largecap,Realty
+02-06-2026 9:45 AM,NTPC,Largecap,Power & Utilities
+02-06-2026 9:45 AM,BAJAJFINSV,Largecap,Financials
+02-06-2026 9:45 AM,ICICIPRULI,Largecap,Financials
+02-06-2026 10:00 AM,HINDZINC,Largecap,Metals & Mining
+02-06-2026 10:00 AM,VEDL,Largecap,Metals & Mining
+02-06-2026 10:00 AM,BAJAJFINSV,Largecap,Financials
+02-06-2026 10:00 AM,PAYTM,Largecap,I.T
+02-06-2026 10:15 AM,NHPC,Largecap,Power & Utilities
+02-06-2026 10:45 AM,BAJAJFINSV,Largecap,Financials
+02-06-2026 10:45 AM,NHPC,Largecap,Power & Utilities
+02-06-2026 10:45 AM,BSE,Largecap,Financials
+02-06-2026 10:45 AM,SBICARD,Largecap,Financials
+02-06-2026 11:00 AM,NHPC,Largecap,Power & Utilities
+02-06-2026 11:15 AM,NTPC,Largecap,Power & Utilities
+02-06-2026 11:30 AM,BSE,Largecap,Financials
+02-06-2026 11:45 AM,RELIANCE,Largecap,Energy
+02-06-2026 11:45 AM,GODREJCP,Largecap,FMCG
+02-06-2026 11:45 AM,NHPC,Largecap,Power & Utilities
+02-06-2026 11:45 AM,BSE,Largecap,Financials
+02-06-2026 12:00 PM,VEDL,Largecap,Metals & Mining
+02-06-2026 12:00 PM,ICICIPRULI,Largecap,Financials
+02-06-2026 12:00 PM,BSE,Largecap,Financials
+02-06-2026 3:15 PM,NHPC,Largecap,Power & Utilities
+03-06-2026 9:15 AM,ASHOKLEY,Largecap,Auto
+03-06-2026 9:15 AM,CONCOR,Largecap,Transportation
+03-06-2026 9:15 AM,POLICYBZR,Largecap,I.T
+03-06-2026 9:30 AM,HDFCAMC,Largecap,Financials
+03-06-2026 9:30 AM,PAYTM,Largecap,I.T
+03-06-2026 9:45 AM,MANAPPURAM,Largecap,Financials
+03-06-2026 9:45 AM,CONCOR,Largecap,Transportation
+03-06-2026 9:45 AM,PAYTM,Largecap,I.T
+03-06-2026 10:00 AM,HINDZINC,Largecap,Metals & Mining
+03-06-2026 10:00 AM,VEDL,Largecap,Metals & Mining
+03-06-2026 10:15 AM,HINDZINC,Largecap,Metals & Mining
+03-06-2026 10:45 AM,MANAPPURAM,Largecap,Financials
+03-06-2026 10:45 AM,HDFCAMC,Largecap,Financials
+03-06-2026 10:45 AM,POLICYBZR,Largecap,I.T
+03-06-2026 11:00 AM,GODFRYPHLP,Largecap,FMCG
+03-06-2026 11:00 AM,PATANJALI,Largecap,FMCG
+03-06-2026 11:00 AM,TCS,Largecap,I.T
+03-06-2026 11:00 AM,DALBHARAT,Largecap,Building Materials
+03-06-2026 11:00 AM,IEX,Midcap,Financials
+03-06-2026 11:00 AM,POLICYBZR,Largecap,I.T
+03-06-2026 11:45 AM,HINDZINC,Largecap,Metals & Mining
+03-06-2026 11:45 AM,PATANJALI,Largecap,FMCG
+03-06-2026 11:45 AM,TCS,Largecap,I.T
+03-06-2026 12:00 PM,BHEL,Largecap,Industrials
+03-06-2026 12:00 PM,GODFRYPHLP,Largecap,FMCG
+03-06-2026 12:00 PM,PATANJALI,Largecap,FMCG
+03-06-2026 12:00 PM,POLICYBZR,Largecap,I.T
+03-06-2026 12:15 PM,HDFCAMC,Largecap,Financials
+04-06-2026 9:15 AM,HINDZINC,Largecap,Metals & Mining
+04-06-2026 9:15 AM,TRENT,Largecap,Consumer Discretionary
+04-06-2026 9:15 AM,SBICARD,Largecap,Financials
+04-06-2026 9:30 AM,NATIONALUM,Largecap,Metals & Mining
+04-06-2026 9:30 AM,SBICARD,Largecap,Financials
+04-06-2026 9:45 AM,NATIONALUM,Largecap,Metals & Mining
+04-06-2026 10:00 AM,SAIL,Largecap,Metals & Mining
+04-06-2026 10:15 AM,SAIL,Largecap,Metals & Mining
+04-06-2026 10:30 AM,SAIL,Largecap,Metals & Mining
+04-06-2026 1:00 PM,HINDZINC,Largecap,Metals & Mining
+04-06-2026 1:00 PM,RELIANCE,Largecap,Energy
+04-06-2026 1:00 PM,ULTRACEMCO,Largecap,Building Materials
+04-06-2026 1:15 PM,TRENT,Largecap,Consumer Discretionary
+04-06-2026 2:00 PM,CROMPTON,Midcap,Consumer Discretionary
+04-06-2026 2:15 PM,BHEL,Largecap,Industrials
+04-06-2026 3:00 PM,PATANJALI,Largecap,FMCG
+04-06-2026 3:00 PM,NATIONALUM,Largecap,Metals & Mining
+04-06-2026 3:00 PM,HAL,Largecap,Aerospace & Defence
+04-06-2026 3:00 PM,POLICYBZR,Largecap,I.T
+04-06-2026 3:15 PM,PATANJALI,Largecap,FMCG
+04-06-2026 3:15 PM,POLICYBZR,Largecap,I.T
+05-06-2026 9:15 AM,HINDZINC,Largecap,Metals & Mining
+05-06-2026 9:15 AM,VEDL,Largecap,Metals & Mining
+05-06-2026 9:15 AM,HINDALCO,Largecap,Metals & Mining
+05-06-2026 9:15 AM,TATASTEEL,Largecap,Metals & Mining
+05-06-2026 9:15 AM,NATIONALUM,Largecap,Metals & Mining
+05-06-2026 9:15 AM,JINDALSTEL,Largecap,Metals & Mining
+05-06-2026 9:30 AM,HINDZINC,Largecap,Metals & Mining
+05-06-2026 9:30 AM,VEDL,Largecap,Metals & Mining
+05-06-2026 9:30 AM,JINDALSTEL,Largecap,Metals & Mining
+05-06-2026 9:45 AM,HINDZINC,Largecap,Metals & Mining
+05-06-2026 9:45 AM,VEDL,Largecap,Metals & Mining
+05-06-2026 9:45 AM,HINDALCO,Largecap,Metals & Mining
+05-06-2026 9:45 AM,NATIONALUM,Largecap,Metals & Mining
+05-06-2026 9:45 AM,JINDALSTEL,Largecap,Metals & Mining
+05-06-2026 10:30 AM,HINDZINC,Largecap,Metals & Mining
+05-06-2026 10:30 AM,PATANJALI,Largecap,FMCG
+05-06-2026 10:30 AM,AMBUJACEM,Largecap,Building Materials
+05-06-2026 10:30 AM,DALBHARAT,Largecap,Building Materials
+05-06-2026 10:30 AM,CROMPTON,Midcap,Consumer Discretionary
+05-06-2026 11:30 AM,HINDZINC,Largecap,Metals & Mining
+05-06-2026 11:30 AM,VEDL,Largecap,Metals & Mining
+05-06-2026 11:45 AM,AMBUJACEM,Largecap,Building Materials
+05-06-2026 12:15 PM,MANAPPURAM,Largecap,Financials
+05-06-2026 12:30 PM,SAIL,Largecap,Metals & Mining
+05-06-2026 12:30 PM,TATASTEEL,Largecap,Metals & Mining
+05-06-2026 12:30 PM,NATIONALUM,Largecap,Metals & Mining
+05-06-2026 12:30 PM,DALBHARAT,Largecap,Building Materials
+05-06-2026 12:45 PM,VEDL,Largecap,Metals & Mining
+05-06-2026 1:00 PM,VEDL,Largecap,Metals & Mining
+05-06-2026 1:00 PM,RELIANCE,Largecap,Energy
+05-06-2026 1:00 PM,TATASTEEL,Largecap,Metals & Mining
+05-06-2026 1:00 PM,JINDALSTEL,Largecap,Metals & Mining
+05-06-2026 1:00 PM,BAJAJFINSV,Largecap,Financials
+05-06-2026 1:00 PM,MCX,Largecap,Financials
+05-06-2026 1:15 PM,ANGELONE,Largecap,Financials
+05-06-2026 1:30 PM,HINDZINC,Largecap,Metals & Mining
+05-06-2026 1:30 PM,ANGELONE,Largecap,Financials
+05-06-2026 2:00 PM,PATANJALI,Largecap,FMCG
+05-06-2026 2:00 PM,ANGELONE,Largecap,Financials
+05-06-2026 2:45 PM,HINDZINC,Largecap,Metals & Mining
+05-06-2026 3:15 PM,TCS,Largecap,I.T
+08-06-2026 9:15 AM,SAIL,Largecap,Metals & Mining
+08-06-2026 9:15 AM,INFY,Largecap,I.T
+08-06-2026 9:15 AM,TRENT,Largecap,Consumer Discretionary
+08-06-2026 9:15 AM,ONGC,Largecap,Energy
+08-06-2026 9:15 AM,TATAELXSI,Largecap,I.T
+08-06-2026 9:15 AM,HINDALCO,Largecap,Metals & Mining
+08-06-2026 9:15 AM,TATASTEEL,Largecap,Metals & Mining
+08-06-2026 9:15 AM,UPL,Largecap,Chemicals
+08-06-2026 9:15 AM,CONCOR,Largecap,Transportation
+08-06-2026 9:15 AM,HCLTECH,Largecap,I.T
+08-06-2026 9:15 AM,TCS,Largecap,I.T
+08-06-2026 9:15 AM,BAJAJFINSV,Largecap,Financials
+08-06-2026 9:15 AM,GODREJPROP,Largecap,Realty
+08-06-2026 9:15 AM,JUBLFOOD,Largecap,Consumer Discretionary
+08-06-2026 9:15 AM,OBEROIRLTY,Largecap,Realty
+08-06-2026 9:15 AM,MUTHOOTFIN,Largecap,Financials
+08-06-2026 9:15 AM,LTM,Largecap,I.T
+08-06-2026 9:15 AM,IEX,Midcap,Financials
+08-06-2026 9:15 AM,KPITTECH,Largecap,I.T
+08-06-2026 9:15 AM,SBICARD,Largecap,Financials
+08-06-2026 9:15 AM,SONACOMS,Largecap,Auto
+08-06-2026 9:15 AM,IREDA,Largecap,Financials
+08-06-2026 9:30 AM,WIPRO,Largecap,I.T
+08-06-2026 9:30 AM,KPITTECH,Largecap,I.T
+08-06-2026 9:30 AM,MAZDOCK,Largecap,Aerospace & Defence
+08-06-2026 10:15 AM,WIPRO,Largecap,I.T
+08-06-2026 10:15 AM,BDL,Largecap,Aerospace & Defence
+08-06-2026 11:00 AM,WIPRO,Largecap,I.T
+08-06-2026 11:15 AM,WIPRO,Largecap,I.T
+08-06-2026 11:15 AM,MUTHOOTFIN,Largecap,Financials
+08-06-2026 11:15 AM,PNBHOUSING,Largecap,Financials
+08-06-2026 11:30 AM,WIPRO,Largecap,I.T
+08-06-2026 11:30 AM,PNBHOUSING,Largecap,Financials
+08-06-2026 11:45 AM,SAIL,Largecap,Metals & Mining
+08-06-2026 11:45 AM,WIPRO,Largecap,I.T
+08-06-2026 11:45 AM,MUTHOOTFIN,Largecap,Financials
+08-06-2026 12:00 PM,MUTHOOTFIN,Largecap,Financials
+08-06-2026 1:00 PM,WIPRO,Largecap,I.T
+08-06-2026 1:00 PM,MUTHOOTFIN,Largecap,Financials
+08-06-2026 1:00 PM,IEX,Midcap,Financials
+08-06-2026 1:15 PM,MUTHOOTFIN,Largecap,Financials
+08-06-2026 1:15 PM,IEX,Midcap,Financials
+08-06-2026 1:30 PM,UNOMINDA,Largecap,Auto
+08-06-2026 1:30 PM,MUTHOOTFIN,Largecap,Financials
+08-06-2026 1:45 PM,MUTHOOTFIN,Largecap,Financials
+08-06-2026 2:00 PM,MUTHOOTFIN,Largecap,Financials
+08-06-2026 2:15 PM,OBEROIRLTY,Largecap,Realty
+08-06-2026 2:15 PM,MUTHOOTFIN,Largecap,Financials
+08-06-2026 2:30 PM,SUPREMEIND,Largecap,Plastic products
+08-06-2026 2:30 PM,MUTHOOTFIN,Largecap,Financials
+08-06-2026 2:45 PM,NATIONALUM,Largecap,Metals & Mining
+08-06-2026 3:00 PM,VEDL,Largecap,Metals & Mining
+08-06-2026 3:00 PM,WIPRO,Largecap,I.T
+08-06-2026 3:00 PM,SUPREMEIND,Largecap,Plastic products
+08-06-2026 3:00 PM,MANAPPURAM,Largecap,Financials
+08-06-2026 3:00 PM,OFSS,Largecap,I.T
+08-06-2026 3:00 PM,UNOMINDA,Largecap,Auto
+08-06-2026 3:00 PM,OIL,Largecap,Energy
+08-06-2026 3:00 PM,GODREJPROP,Largecap,Realty
+08-06-2026 3:00 PM,OBEROIRLTY,Largecap,Realty
+08-06-2026 3:00 PM,MUTHOOTFIN,Largecap,Financials
+08-06-2026 3:00 PM,CROMPTON,Midcap,Consumer Discretionary
+08-06-2026 3:00 PM,DMART,Largecap,Consumer Discretionary
+08-06-2026 3:00 PM,IEX,Midcap,Financials
+08-06-2026 3:00 PM,HDFCLIFE,Largecap,Financials
+08-06-2026 3:00 PM,RVNL,Largecap,Realty
+08-06-2026 3:00 PM,SBICARD,Largecap,Financials
+08-06-2026 3:00 PM,POWERINDIA,Largecap,Industrials
+08-06-2026 3:00 PM,SONACOMS,Largecap,Auto
+08-06-2026 3:00 PM,IREDA,Largecap,Financials
+08-06-2026 3:15 PM,TRENT,Largecap,Consumer Discretionary
+08-06-2026 3:15 PM,VEDL,Largecap,Metals & Mining
+08-06-2026 3:15 PM,HINDALCO,Largecap,Metals & Mining
+08-06-2026 3:15 PM,TATASTEEL,Largecap,Metals & Mining
+08-06-2026 3:15 PM,SIEMENS,Largecap,Industrials
+08-06-2026 3:15 PM,MANAPPURAM,Largecap,Financials
+08-06-2026 3:15 PM,NATIONALUM,Largecap,Metals & Mining
+08-06-2026 3:15 PM,JINDALSTEL,Largecap,Metals & Mining
+08-06-2026 3:15 PM,OFSS,Largecap,I.T
+08-06-2026 3:15 PM,UNOMINDA,Largecap,Auto
+08-06-2026 3:15 PM,SOLARINDS,Largecap,Aerospace & Defence
+08-06-2026 3:15 PM,BAJAJ-AUTO,Largecap,Auto
+08-06-2026 3:15 PM,BAJAJFINSV,Largecap,Financials
+08-06-2026 3:15 PM,OIL,Largecap,Energy
+08-06-2026 3:15 PM,GODREJPROP,Largecap,Realty
+08-06-2026 3:15 PM,JUBLFOOD,Largecap,Consumer Discretionary
+08-06-2026 3:15 PM,OBEROIRLTY,Largecap,Realty
+08-06-2026 3:15 PM,MUTHOOTFIN,Largecap,Financials
+08-06-2026 3:15 PM,CROMPTON,Midcap,Consumer Discretionary
+08-06-2026 3:15 PM,ICICIPRULI,Largecap,Financials
+08-06-2026 3:15 PM,DMART,Largecap,Consumer Discretionary
+08-06-2026 3:15 PM,COCHINSHIP,Largecap,Aerospace & Defence
+08-06-2026 3:15 PM,IEX,Midcap,Financials
+08-06-2026 3:15 PM,HDFCLIFE,Largecap,Financials
+08-06-2026 3:15 PM,HDFCAMC,Largecap,Financials
+08-06-2026 3:15 PM,RVNL,Largecap,Realty
+08-06-2026 3:15 PM,POWERINDIA,Largecap,Industrials
+08-06-2026 3:15 PM,IREDA,Largecap,Financials
+09-06-2026 9:15 AM,TATASTEEL,Largecap,Metals & Mining
+09-06-2026 9:15 AM,OIL,Largecap,Energy
+09-06-2026 9:15 AM,COALINDIA,Largecap,Metals & Mining
+09-06-2026 9:15 AM,POWERINDIA,Largecap,Industrials
+09-06-2026 9:30 AM,INFY,Largecap,I.T
+09-06-2026 9:30 AM,TATAPOWER,Largecap,Power & Utilities
+09-06-2026 9:30 AM,POWERINDIA,Largecap,Industrials
+09-06-2026 9:45 AM,TATAPOWER,Largecap,Power & Utilities
+09-06-2026 9:45 AM,NATIONALUM,Largecap,Metals & Mining
+09-06-2026 9:45 AM,COALINDIA,Largecap,Metals & Mining
+09-06-2026 9:45 AM,KPITTECH,Largecap,I.T
+09-06-2026 9:45 AM,ETERNAL,Largecap,I.T
+09-06-2026 10:00 AM,TATAPOWER,Largecap,Power & Utilities
+09-06-2026 10:00 AM,OFSS,Largecap,I.T
+09-06-2026 10:00 AM,OIL,Largecap,Energy
+09-06-2026 10:00 AM,ETERNAL,Largecap,I.T
+09-06-2026 10:15 AM,NATIONALUM,Largecap,Metals & Mining
+09-06-2026 11:15 AM,OFSS,Largecap,I.T
+09-06-2026 1:00 PM,SUPREMEIND,Largecap,Plastic products
+09-06-2026 1:15 PM,JINDALSTEL,Largecap,Metals & Mining
+09-06-2026 1:15 PM,OFSS,Largecap,I.T
+09-06-2026 1:15 PM,COFORGE,Largecap,I.T
+09-06-2026 1:30 PM,ONGC,Largecap,Energy
+09-06-2026 1:30 PM,TATAPOWER,Largecap,Power & Utilities
+09-06-2026 1:30 PM,OFSS,Largecap,I.T
+09-06-2026 1:45 PM,TATAPOWER,Largecap,Power & Utilities
+09-06-2026 1:45 PM,JINDALSTEL,Largecap,Metals & Mining
+09-06-2026 2:00 PM,INDUSTOWER,Largecap,Telecom
+09-06-2026 2:30 PM,ONGC,Largecap,Energy
+10-06-2026 9:15 AM,ABB,Largecap,Industrials
+10-06-2026 9:15 AM,INFY,Largecap,I.T
+10-06-2026 9:15 AM,TATAPOWER,Largecap,Power & Utilities
+10-06-2026 9:15 AM,TATAELXSI,Largecap,I.T
+10-06-2026 9:15 AM,HINDALCO,Largecap,Metals & Mining
+10-06-2026 9:15 AM,JINDALSTEL,Largecap,Metals & Mining
+10-06-2026 9:15 AM,NTPC,Largecap,Power & Utilities
+10-06-2026 9:15 AM,ADANIPOWER,Largecap,Power & Utilities
+10-06-2026 9:15 AM,OIL,Largecap,Energy
+10-06-2026 9:15 AM,POWERINDIA,Largecap,Industrials
+10-06-2026 9:45 AM,JINDALSTEL,Largecap,Metals & Mining
+10-06-2026 10:00 AM,JINDALSTEL,Largecap,Metals & Mining
+10-06-2026 11:30 AM,OIL,Largecap,Energy
+10-06-2026 12:15 PM,TATAELXSI,Largecap,I.T
+10-06-2026 12:30 PM,ONGC,Largecap,Energy
+10-06-2026 12:45 PM,ONGC,Largecap,Energy
+10-06-2026 12:45 PM,OIL,Largecap,Energy
+10-06-2026 1:00 PM,OIL,Largecap,Energy
+10-06-2026 1:15 PM,OIL,Largecap,Energy
+10-06-2026 1:30 PM,BHEL,Largecap,Industrials
+10-06-2026 1:30 PM,ONGC,Largecap,Energy
+10-06-2026 1:30 PM,TATASTEEL,Largecap,Metals & Mining
+10-06-2026 1:30 PM,OIL,Largecap,Energy
+10-06-2026 1:30 PM,POWERINDIA,Largecap,Industrials
+10-06-2026 1:45 PM,BHEL,Largecap,Industrials
+10-06-2026 1:45 PM,UPL,Largecap,Chemicals
+10-06-2026 1:45 PM,NTPC,Largecap,Power & Utilities
+10-06-2026 1:45 PM,SOLARINDS,Largecap,Aerospace & Defence
+10-06-2026 1:45 PM,OIL,Largecap,Energy
+10-06-2026 2:00 PM,ONGC,Largecap,Energy
+10-06-2026 2:00 PM,SOLARINDS,Largecap,Aerospace & Defence
+10-06-2026 2:00 PM,OIL,Largecap,Energy
+10-06-2026 2:00 PM,HDFCLIFE,Largecap,Financials
+10-06-2026 2:15 PM,SOLARINDS,Largecap,Aerospace & Defence
+10-06-2026 2:15 PM,OIL,Largecap,Energy
+10-06-2026 2:15 PM,COALINDIA,Largecap,Metals & Mining
+10-06-2026 2:15 PM,HDFCLIFE,Largecap,Financials
+10-06-2026 2:30 PM,TATAELXSI,Largecap,I.T
+10-06-2026 2:30 PM,TATASTEEL,Largecap,Metals & Mining
+10-06-2026 2:30 PM,NTPC,Largecap,Power & Utilities
+10-06-2026 2:30 PM,SOLARINDS,Largecap,Aerospace & Defence
+10-06-2026 2:30 PM,ADANIPOWER,Largecap,Power & Utilities
+10-06-2026 2:30 PM,OIL,Largecap,Energy
+10-06-2026 2:30 PM,JSWENERGY,Largecap,Power & Utilities
+10-06-2026 2:30 PM,ICICIPRULI,Largecap,Financials
+10-06-2026 2:30 PM,HDFCLIFE,Largecap,Financials
+10-06-2026 2:45 PM,TATAELXSI,Largecap,I.T
+10-06-2026 2:45 PM,SOLARINDS,Largecap,Aerospace & Defence
+10-06-2026 2:45 PM,ICICIPRULI,Largecap,Financials
+10-06-2026 2:45 PM,KPITTECH,Largecap,I.T
+10-06-2026 3:00 PM,BHEL,Largecap,Industrials
+10-06-2026 3:00 PM,TATAELXSI,Largecap,I.T
+10-06-2026 3:00 PM,SIEMENS,Largecap,Industrials
+10-06-2026 3:00 PM,WIPRO,Largecap,I.T
+10-06-2026 3:00 PM,HCLTECH,Largecap,I.T
+10-06-2026 3:00 PM,JINDALSTEL,Largecap,Metals & Mining
+10-06-2026 3:00 PM,NTPC,Largecap,Power & Utilities
+10-06-2026 3:00 PM,SOLARINDS,Largecap,Aerospace & Defence
+10-06-2026 3:00 PM,NAUKRI,Largecap,I.T
+10-06-2026 3:00 PM,ASTRAL,Largecap,Plastic products
+10-06-2026 3:00 PM,ADANIPOWER,Largecap,Power & Utilities
+10-06-2026 3:00 PM,JSWENERGY,Largecap,Power & Utilities
+10-06-2026 3:00 PM,PERSISTENT,Largecap,I.T
+10-06-2026 3:00 PM,COALINDIA,Largecap,Metals & Mining
+10-06-2026 3:00 PM,CROMPTON,Midcap,Consumer Discretionary
+10-06-2026 3:00 PM,LTM,Largecap,I.T
+10-06-2026 3:00 PM,ICICIPRULI,Largecap,Financials
+10-06-2026 3:00 PM,DMART,Largecap,Consumer Discretionary
+10-06-2026 3:00 PM,SBILIFE,Largecap,Financials
+10-06-2026 3:00 PM,ICICIGI,Largecap,Financials
+10-06-2026 3:00 PM,HDFCLIFE,Largecap,Financials
+10-06-2026 3:00 PM,KPITTECH,Largecap,I.T
+10-06-2026 3:00 PM,ETERNAL,Largecap,I.T
+10-06-2026 3:00 PM,KFINTECH,Midcap,Financials
+10-06-2026 3:15 PM,SIEMENS,Largecap,Industrials
+10-06-2026 3:15 PM,WIPRO,Largecap,I.T
+10-06-2026 3:15 PM,UPL,Largecap,Chemicals
+10-06-2026 3:15 PM,HCLTECH,Largecap,I.T
+10-06-2026 3:15 PM,SOLARINDS,Largecap,Aerospace & Defence
+10-06-2026 3:15 PM,NAUKRI,Largecap,I.T
+11-06-2026 9:15 AM,BEL,Largecap,Aerospace & Defence
+11-06-2026 9:15 AM,INFY,Largecap,I.T
+11-06-2026 9:15 AM,TATAPOWER,Largecap,Power & Utilities
+11-06-2026 9:15 AM,TATAELXSI,Largecap,I.T
+11-06-2026 9:15 AM,HINDALCO,Largecap,Metals & Mining
+11-06-2026 9:15 AM,UPL,Largecap,Chemicals
+11-06-2026 9:15 AM,HCLTECH,Largecap,I.T
+11-06-2026 9:15 AM,OFSS,Largecap,I.T
+11-06-2026 9:15 AM,COFORGE,Largecap,I.T
+11-06-2026 9:15 AM,TECHM,Largecap,I.T
+11-06-2026 9:15 AM,BAJAJ-AUTO,Largecap,Auto
+11-06-2026 9:15 AM,PERSISTENT,Largecap,I.T
+11-06-2026 9:15 AM,LTM,Largecap,I.T
+11-06-2026 9:15 AM,DMART,Largecap,Consumer Discretionary
+11-06-2026 9:15 AM,ICICIGI,Largecap,Financials
+11-06-2026 9:15 AM,AMBER,Largecap,Consumer Discretionary
+11-06-2026 9:15 AM,PREMIERENE,Largecap,Services
+11-06-2026 9:45 AM,OFSS,Largecap,I.T
+11-06-2026 9:45 AM,AMBER,Largecap,Consumer Discretionary
+11-06-2026 10:00 AM,LTM,Largecap,I.T
+11-06-2026 10:45 AM,TATAPOWER,Largecap,Power & Utilities
+11-06-2026 11:00 AM,TATAPOWER,Largecap,Power & Utilities
+11-06-2026 11:15 AM,LTM,Largecap,I.T
+11-06-2026 11:30 AM,ABB,Largecap,Industrials
+11-06-2026 12:45 PM,SOLARINDS,Largecap,Aerospace & Defence
+11-06-2026 12:45 PM,JSWENERGY,Largecap,Power & Utilities
+11-06-2026 1:00 PM,ONGC,Largecap,Energy
+11-06-2026 1:00 PM,SOLARINDS,Largecap,Aerospace & Defence
+11-06-2026 1:00 PM,JSWENERGY,Largecap,Power & Utilities
+11-06-2026 1:15 PM,SOLARINDS,Largecap,Aerospace & Defence
+11-06-2026 1:15 PM,JSWENERGY,Largecap,Power & Utilities
+11-06-2026 1:15 PM,AMBER,Largecap,Consumer Discretionary
+11-06-2026 1:30 PM,SOLARINDS,Largecap,Aerospace & Defence
+11-06-2026 1:30 PM,SBILIFE,Largecap,Financials
+11-06-2026 2:00 PM,ONGC,Largecap,Energy
+11-06-2026 2:00 PM,AMBER,Largecap,Consumer Discretionary
+11-06-2026 2:15 PM,SOLARINDS,Largecap,Aerospace & Defence
+11-06-2026 3:00 PM,ADANIENSOL,Largecap,Power & Utilities
+11-06-2026 3:00 PM,DMART,Largecap,Consumer Discretionary
+11-06-2026 3:00 PM,ICICIGI,Largecap,Financials
+11-06-2026 3:00 PM,AMBER,Largecap,Consumer Discretionary
+12-06-2026 9:15 AM,ONGC,Largecap,Energy
+12-06-2026 9:15 AM,HINDALCO,Largecap,Metals & Mining
+12-06-2026 9:15 AM,OIL,Largecap,Energy
+12-06-2026 9:15 AM,COALINDIA,Largecap,Metals & Mining
+12-06-2026 9:15 AM,ICICIGI,Largecap,Financials
+12-06-2026 9:30 AM,BAJAJ-AUTO,Largecap,Auto
+12-06-2026 9:30 AM,ICICIGI,Largecap,Financials
+12-06-2026 9:45 AM,BAJAJ-AUTO,Largecap,Auto
+12-06-2026 10:30 AM,ONGC,Largecap,Energy
+12-06-2026 10:45 AM,ONGC,Largecap,Energy
+12-06-2026 11:15 AM,COALINDIA,Largecap,Metals & Mining
+12-06-2026 11:45 AM,TATACONSUM,Largecap,FMCG
+12-06-2026 12:00 PM,ICICIGI,Largecap,Financials
+12-06-2026 12:30 PM,TECHM,Largecap,I.T
+12-06-2026 12:45 PM,ONGC,Largecap,Energy
+12-06-2026 12:45 PM,TECHM,Largecap,I.T
+12-06-2026 1:00 PM,ICICIGI,Largecap,Financials
+12-06-2026 2:15 PM,NESTLEIND,Largecap,FMCG
+12-06-2026 2:30 PM,PREMIERENE,Largecap,Services
+15-06-2026 12:45 pm,ZYDUSLIFE,Largecap,Healthcare
+15-06-2026 3:00 pm,NMDC,Largecap,Metals & Mining
+15-06-2026 3:00 pm,INDUSTOWER,Largecap,Telecom
+16-06-2026 9:15 am,HINDALCO,Largecap,Metals & Mining
+16-06-2026 9:15 am,ZYDUSLIFE,Largecap,Healthcare
+16-06-2026 10:00 am,NMDC,Largecap,Metals & Mining
+16-06-2026 11:00 am,ZYDUSLIFE,Largecap,Healthcare
+16-06-2026 12:00 pm,NMDC,Largecap,Metals & Mining
+16-06-2026 12:45 pm,CIPLA,Largecap,Healthcare
+17-06-2026 9:15 am,SAIL,Largecap,Metals & Mining
+17-06-2026 9:15 am,INDUSTOWER,Largecap,Telecom
+17-06-2026 9:45 am,CIPLA,Largecap,Healthcare
+17-06-2026 11:00 am,CIPLA,Largecap,Healthcare
+17-06-2026 11:00 am,TMPV,Largecap,Auto
+17-06-2026 11:15 am,CIPLA,Largecap,Healthcare
+17-06-2026 11:15 am,TMPV,Largecap,Auto
+17-06-2026 11:30 am,COLPAL,Largecap,FMCG
+17-06-2026 11:30 am,ZYDUSLIFE,Largecap,Healthcare
+17-06-2026 11:45 am,CIPLA,Largecap,Healthcare
+17-06-2026 11:45 am,COLPAL,Largecap,FMCG
+17-06-2026 12:00 pm,CIPLA,Largecap,Healthcare
+17-06-2026 12:30 pm,COLPAL,Largecap,FMCG
+17-06-2026 1:00 pm,TMPV,Largecap,Auto
+17-06-2026 1:45 pm,TMPV,Largecap,Auto
+17-06-2026 3:15 pm,COLPAL,Largecap,FMCG
+19-06-2026 9:15 am,INFY,Largecap,I.T
+19-06-2026 9:15 am,TCS,Largecap,I.T
+19-06-2026 2:45 pm,EXIDEIND,Largecap,Auto
+19-06-2026 2:45 pm,COLPAL,Largecap,FMCG
+22-06-2026 9:15 am,VBL,Largecap,FMCG
+22-06-2026 9:30 am,VBL,Largecap,FMCG
+22-06-2026 10:45 am,ASIANPAINT,Largecap,Building Materials
+22-06-2026 11:00 am,VBL,Largecap,FMCG
+22-06-2026 12:00 pm,ASIANPAINT,Largecap,Building Materials
+22-06-2026 12:15 pm,SAIL,Largecap,Metals & Mining
+22-06-2026 12:15 pm,VBL,Largecap,FMCG
+22-06-2026 12:45 pm,SAIL,Largecap,Metals & Mining
+22-06-2026 1:00 pm,SAIL,Largecap,Metals & Mining
+22-06-2026 1:15 pm,SAIL,Largecap,Metals & Mining
+22-06-2026 1:15 pm,ASIANPAINT,Largecap,Building Materials
+22-06-2026 1:15 pm,VBL,Largecap,FMCG
+22-06-2026 1:30 pm,SAIL,Largecap,Metals & Mining
+22-06-2026 1:30 pm,ASIANPAINT,Largecap,Building Materials
+22-06-2026 1:30 pm,VBL,Largecap,FMCG
+22-06-2026 1:45 pm,ASIANPAINT,Largecap,Building Materials
+22-06-2026 2:30 pm,NMDC,Largecap,Metals & Mining
+22-06-2026 2:45 pm,COLPAL,Largecap,FMCG
+22-06-2026 3:00 pm,COLPAL,Largecap,FMCG
+23-06-2026 9:15 am,JSWSTEEL,Largecap,Metals & Mining
+23-06-2026 9:15 am,VEDL,Largecap,Metals & Mining
+23-06-2026 9:15 am,ASIANPAINT,Largecap,Building Materials
+23-06-2026 9:15 am,NMDC,Largecap,Metals & Mining
+23-06-2026 9:15 am,JINDALSTEL,Largecap,Metals & Mining
+23-06-2026 10:15 am,VEDL,Largecap,Metals & Mining
+23-06-2026 10:15 am,NATIONALUM,Largecap,Metals & Mining
+23-06-2026 10:30 am,NATIONALUM,Largecap,Metals & Mining
+23-06-2026 10:30 am,COALINDIA,Largecap,Metals & Mining
+23-06-2026 10:45 am,PATANJALI,Largecap,FMCG
+23-06-2026 10:45 am,JINDALSTEL,Largecap,Metals & Mining
+23-06-2026 11:15 am,JINDALSTEL,Largecap,Metals & Mining
+23-06-2026 11:15 am,BSE,Largecap,Financials
+23-06-2026 11:30 am,HINDZINC,Largecap,Metals & Mining
+23-06-2026 11:30 am,JSWSTEEL,Largecap,Metals & Mining
+23-06-2026 11:30 am,TATASTEEL,Largecap,Metals & Mining
+23-06-2026 11:30 am,NMDC,Largecap,Metals & Mining
+23-06-2026 11:30 am,NATIONALUM,Largecap,Metals & Mining
+23-06-2026 11:30 am,JINDALSTEL,Largecap,Metals & Mining
+23-06-2026 11:30 am,BSE,Largecap,Financials
+23-06-2026 11:45 am,SAIL,Largecap,Metals & Mining
+23-06-2026 11:45 am,HINDZINC,Largecap,Metals & Mining
+23-06-2026 11:45 am,JSWSTEEL,Largecap,Metals & Mining
+23-06-2026 11:45 am,TATAPOWER,Largecap,Power & Utilities
+23-06-2026 11:45 am,TATASTEEL,Largecap,Metals & Mining
+23-06-2026 11:45 am,TMPV,Largecap,Auto
+23-06-2026 11:45 am,WIPRO,Largecap,I.T
+23-06-2026 11:45 am,NMDC,Largecap,Metals & Mining
+23-06-2026 11:45 am,NATIONALUM,Largecap,Metals & Mining
+23-06-2026 11:45 am,JINDALSTEL,Largecap,Metals & Mining
+23-06-2026 11:45 am,CANBK,Largecap,Bank
+23-06-2026 11:45 am,BSE,Largecap,Financials
+23-06-2026 11:45 am,IRFC,Largecap,Financials
+23-06-2026 11:45 am,WAAREEENER,Largecap,Industrials
+23-06-2026 12:00 pm,HINDZINC,Largecap,Metals & Mining
+23-06-2026 12:15 pm,SAIL,Largecap,Metals & Mining
+23-06-2026 12:15 pm,JSWSTEEL,Largecap,Metals & Mining
+23-06-2026 12:15 pm,JINDALSTEL,Largecap,Metals & Mining
+23-06-2026 12:30 pm,JSWSTEEL,Largecap,Metals & Mining
+23-06-2026 12:30 pm,TMPV,Largecap,Auto
+23-06-2026 12:30 pm,NMDC,Largecap,Metals & Mining
+23-06-2026 12:30 pm,NATIONALUM,Largecap,Metals & Mining
+23-06-2026 12:45 pm,SAIL,Largecap,Metals & Mining
+23-06-2026 12:45 pm,HINDZINC,Largecap,Metals & Mining
+23-06-2026 12:45 pm,JSWSTEEL,Largecap,Metals & Mining
+23-06-2026 12:45 pm,NMDC,Largecap,Metals & Mining
+23-06-2026 12:45 pm,NATIONALUM,Largecap,Metals & Mining
+23-06-2026 12:45 pm,OIL,Largecap,Energy
+23-06-2026 1:00 pm,JSWSTEEL,Largecap,Metals & Mining
+23-06-2026 1:00 pm,NMDC,Largecap,Metals & Mining
+23-06-2026 1:00 pm,NATIONALUM,Largecap,Metals & Mining
+23-06-2026 1:00 pm,JINDALSTEL,Largecap,Metals & Mining
+23-06-2026 1:00 pm,OIL,Largecap,Energy
+23-06-2026 1:15 pm,JSWSTEEL,Largecap,Metals & Mining
+23-06-2026 1:15 pm,HINDALCO,Largecap,Metals & Mining
+23-06-2026 1:15 pm,NMDC,Largecap,Metals & Mining
+23-06-2026 1:15 pm,NATIONALUM,Largecap,Metals & Mining
+23-06-2026 1:30 pm,HINDALCO,Largecap,Metals & Mining
+23-06-2026 1:30 pm,TMPV,Largecap,Auto
+23-06-2026 1:45 pm,JSWSTEEL,Largecap,Metals & Mining
+23-06-2026 1:45 pm,TATASTEEL,Largecap,Metals & Mining
+23-06-2026 1:45 pm,INDUSTOWER,Largecap,Telecom
+23-06-2026 3:00 pm,INFY,Largecap,I.T
+23-06-2026 3:00 pm,TCS,Largecap,I.T
+23-06-2026 3:00 pm,BAJAJ-AUTO,Largecap,Auto
+23-06-2026 3:00 pm,INDUSTOWER,Largecap,Telecom
+23-06-2026 3:15 pm,WIPRO,Largecap,I.T
+23-06-2026 3:15 pm,SUPREMEIND,Largecap,Plastic products
+23-06-2026 3:15 pm,CANBK,Largecap,Bank
+23-06-2026 3:15 pm,BAJAJ-AUTO,Largecap,Auto
+24-06-2026 9:15 am,JSWSTEEL,Largecap,Metals & Mining
+24-06-2026 9:15 am,PIIND,Largecap,Chemicals
+24-06-2026 9:15 am,IRFC,Largecap,Financials
+24-06-2026 9:30 am,HINDZINC,Largecap,Metals & Mining
+24-06-2026 9:30 am,ONGC,Largecap,Energy
+24-06-2026 9:30 am,UPL,Largecap,Chemicals
+24-06-2026 9:30 am,PIIND,Largecap,Chemicals
+24-06-2026 9:30 am,NATIONALUM,Largecap,Metals & Mining
+24-06-2026 9:30 am,CANBK,Largecap,Bank
+24-06-2026 9:30 am,BAJAJ-AUTO,Largecap,Auto
+24-06-2026 9:45 am,JSWSTEEL,Largecap,Metals & Mining
+24-06-2026 9:45 am,PATANJALI,Largecap,FMCG
+24-06-2026 9:45 am,TATASTEEL,Largecap,Metals & Mining
+24-06-2026 9:45 am,SUPREMEIND,Largecap,Plastic products
+24-06-2026 9:45 am,UPL,Largecap,Chemicals
+24-06-2026 9:45 am,PIIND,Largecap,Chemicals
+24-06-2026 9:45 am,NATIONALUM,Largecap,Metals & Mining
+24-06-2026 9:45 am,IRFC,Largecap,Financials
+24-06-2026 11:15 am,TATAPOWER,Largecap,Power & Utilities
+24-06-2026 11:15 am,TMPV,Largecap,Auto
+24-06-2026 12:00 pm,TATAPOWER,Largecap,Power & Utilities
+24-06-2026 12:15 pm,ONGC,Largecap,Energy
+24-06-2026 2:30 pm,TATASTEEL,Largecap,Metals & Mining
+24-06-2026 2:45 pm,ONGC,Largecap,Energy
+24-06-2026 3:00 pm,ONGC,Largecap,Energy
+24-06-2026 3:00 pm,TATAPOWER,Largecap,Power & Utilities
+24-06-2026 3:00 pm,COALINDIA,Largecap,Metals & Mining
+24-06-2026 3:00 pm,INDUSTOWER,Largecap,Telecom
+24-06-2026 3:00 pm,BSE,Largecap,Financials
+24-06-2026 3:00 pm,IRFC,Largecap,Financials
+24-06-2026 3:15 pm,TATAPOWER,Largecap,Power & Utilities
+24-06-2026 3:15 pm,COALINDIA,Largecap,Metals & Mining
+24-06-2026 3:15 pm,BSE,Largecap,Financials
+24-06-2026 3:15 pm,IRFC,Largecap,Financials
+25-06-2026 9:15 am,HINDZINC,Largecap,Metals & Mining
+25-06-2026 9:15 am,VEDL,Largecap,Metals & Mining
+25-06-2026 9:15 am,SUPREMEIND,Largecap,Plastic products
+25-06-2026 9:15 am,NATIONALUM,Largecap,Metals & Mining
+25-06-2026 9:15 am,ASTRAL,Largecap,Plastic products
+25-06-2026 9:15 am,COALINDIA,Largecap,Metals & Mining
+25-06-2026 9:30 am,SUPREMEIND,Largecap,Plastic products
+25-06-2026 9:30 am,POWERGRID,Largecap,Power & Utilities
+25-06-2026 9:30 am,COALINDIA,Largecap,Metals & Mining
+25-06-2026 9:30 am,BSE,Largecap,Financials
+25-06-2026 9:45 am,ONGC,Largecap,Energy
+25-06-2026 9:45 am,ASTRAL,Largecap,Plastic products
+25-06-2026 10:00 am,ONGC,Largecap,Energy
+25-06-2026 10:00 am,SUPREMEIND,Largecap,Plastic products
+25-06-2026 10:00 am,COALINDIA,Largecap,Metals & Mining
+25-06-2026 10:15 am,HINDZINC,Largecap,Metals & Mining
+25-06-2026 10:15 am,ONGC,Largecap,Energy
+25-06-2026 10:15 am,NATIONALUM,Largecap,Metals & Mining
+25-06-2026 10:15 am,OIL,Largecap,Energy
+25-06-2026 10:15 am,COALINDIA,Largecap,Metals & Mining
+25-06-2026 11:00 am,ONGC,Largecap,Energy
+25-06-2026 11:00 am,OIL,Largecap,Energy
+25-06-2026 11:00 am,INDUSTOWER,Largecap,Telecom
+25-06-2026 11:15 am,PIIND,Largecap,Chemicals
+25-06-2026 11:45 am,INDUSTOWER,Largecap,Telecom
+25-06-2026 12:00 pm,ASTRAL,Largecap,Plastic products
+25-06-2026 12:15 pm,ONGC,Largecap,Energy
+25-06-2026 12:15 pm,OIL,Largecap,Energy
+25-06-2026 12:15 pm,COALINDIA,Largecap,Metals & Mining
+25-06-2026 12:15 pm,INDUSTOWER,Largecap,Telecom
+25-06-2026 12:30 pm,HINDZINC,Largecap,Metals & Mining
+25-06-2026 12:30 pm,ONGC,Largecap,Energy
+25-06-2026 12:30 pm,SUPREMEIND,Largecap,Plastic products
+25-06-2026 12:30 pm,ASTRAL,Largecap,Plastic products
+25-06-2026 12:30 pm,INDUSTOWER,Largecap,Telecom
+25-06-2026 12:45 pm,COALINDIA,Largecap,Metals & Mining
+25-06-2026 12:45 pm,INDUSTOWER,Largecap,Telecom
+25-06-2026 1:00 pm,ONGC,Largecap,Energy
+25-06-2026 1:00 pm,VMM,Largecap,Consumer Discretionary
+25-06-2026 1:15 pm,VMM,Largecap,Consumer Discretionary
+25-06-2026 1:45 pm,ONGC,Largecap,Energy
+25-06-2026 1:45 pm,IDEA,Largecap,Telecom-Service
+25-06-2026 2:00 pm,TATAPOWER,Largecap,Power & Utilities
+25-06-2026 2:00 pm,CANBK,Largecap,Bank
+25-06-2026 2:00 pm,POWERGRID,Largecap,Power & Utilities
+25-06-2026 2:15 pm,HINDZINC,Largecap,Metals & Mining
+25-06-2026 2:15 pm,PIIND,Largecap,Chemicals
+25-06-2026 2:15 pm,NATIONALUM,Largecap,Metals & Mining
+25-06-2026 2:15 pm,VMM,Largecap,Consumer Discretionary
+25-06-2026 2:30 pm,HINDZINC,Largecap,Metals & Mining
+25-06-2026 2:30 pm,TATAPOWER,Largecap,Power & Utilities
+25-06-2026 2:30 pm,ASIANPAINT,Largecap,Building Materials
+25-06-2026 2:30 pm,NATIONALUM,Largecap,Metals & Mining
+25-06-2026 2:30 pm,CANBK,Largecap,Bank
+25-06-2026 2:30 pm,ASTRAL,Largecap,Plastic products
+25-06-2026 2:30 pm,POWERGRID,Largecap,Power & Utilities
+25-06-2026 2:45 pm,HINDZINC,Largecap,Metals & Mining
+25-06-2026 2:45 pm,NATIONALUM,Largecap,Metals & Mining
+25-06-2026 2:45 pm,WAAREEENER,Largecap,Industrials
+25-06-2026 3:00 pm,ONGC,Largecap,Energy
+25-06-2026 3:00 pm,TATAPOWER,Largecap,Power & Utilities
+25-06-2026 3:00 pm,HINDALCO,Largecap,Metals & Mining
+25-06-2026 3:00 pm,ASIANPAINT,Largecap,Building Materials
+25-06-2026 3:00 pm,JINDALSTEL,Largecap,Metals & Mining
+25-06-2026 3:00 pm,ASTRAL,Largecap,Plastic products
+25-06-2026 3:00 pm,POWERGRID,Largecap,Power & Utilities
+25-06-2026 3:00 pm,LTM,Largecap,I.T
+25-06-2026 3:00 pm,WAAREEENER,Largecap,Industrials
+25-06-2026 3:00 pm,VMM,Largecap,Consumer Discretionary
+25-06-2026 3:15 pm,TATAPOWER,Largecap,Power & Utilities
+25-06-2026 3:15 pm,HINDALCO,Largecap,Metals & Mining
+25-06-2026 3:15 pm,ASIANPAINT,Largecap,Building Materials
+25-06-2026 3:15 pm,PIIND,Largecap,Chemicals
