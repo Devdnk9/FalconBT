@@ -13,6 +13,16 @@ Responsibilities
 
 from __future__ import annotations
 
+from charts.equity_curve import EquityCurve
+from reports.equity import Equity
+from charts.drawdown_curve import DrawdownCurve
+from charts.sector_bar import SectorBar
+from charts.marketcap_bar import MarketCapBar
+from charts.weekday_bar import WeekdayBar
+from charts.monthly_returns import MonthlyReturns
+
+import shutil
+
 from pathlib import Path
 import csv
 from datetime import datetime
@@ -21,6 +31,12 @@ from core.trade import Trade
 from core.portfolio import Portfolio
 
 from utils.logger import get_logger
+import json
+
+import pandas as pd
+
+from reports.analytics import Analytics
+
 
 logger = get_logger(__name__)
 
@@ -49,6 +65,52 @@ class ReportExporter:
             parents=True,
             exist_ok=True,
         )
+        # ==========================================================
+        # Copy Assets
+        # ==========================================================
+
+        assets_dir = Path(__file__).resolve().parent.parent / "assets"
+
+        if assets_dir.exists():
+
+            shutil.copytree(
+                assets_dir,
+                self.output_dir / "assets",
+                dirs_exist_ok=True,
+            )
+
+            logger.info(
+                "Assets copied -> %s",
+                self.output_dir / "assets",
+            )
+
+        else:
+
+            logger.warning(
+                "Assets folder not found: %s",
+                assets_dir,
+            )
+    
+    # --------------------------------------------------
+    # Subfolders
+    # --------------------------------------------------
+
+        self.analytics_dir = (
+            self.output_dir / "analytics"
+        )
+
+        self.analytics_dir.mkdir(
+            exist_ok=True,
+        )
+
+        self.charts_dir = (
+            self.output_dir / "charts"
+        )
+
+        self.charts_dir.mkdir(
+            exist_ok=True,
+        )
+
 
     # ==========================================================
     # Trade Export
@@ -174,3 +236,137 @@ class ReportExporter:
         )
 
         return filename
+    
+    # ==========================================================
+    # Analytics Export
+    # ==========================================================
+
+    def export_analytics(
+        self,
+        analytics: Analytics,
+    ) -> None:
+        """
+        Export all analytics dataframes.
+        """
+
+        exports = {
+            "sector_summary.csv":
+                analytics.sector_summary,
+
+            "marketcap_summary.csv":
+                analytics.marketcap_summary,
+
+            "weekday_summary.csv":
+                analytics.weekday_summary,
+
+            "best_trades.csv":
+                analytics.best_trades,
+
+            "worst_trades.csv":
+                analytics.worst_trades,
+        }
+
+        for filename, dataframe in exports.items():
+
+            path = (
+                self.analytics_dir
+                / filename
+            )
+
+            dataframe.to_csv(path)
+
+            logger.info(
+                "Analytics exported -> %s",
+                path,
+            )
+
+    # ==========================================================
+    # Charts
+    # ==========================================================
+
+    def export_charts(
+        self,
+        equity: Equity,
+        analytics: Analytics,
+    ) -> None:
+        """
+        Export all charts.
+        """
+
+        equity_chart = EquityCurve(
+            self.charts_dir
+        )
+
+        drawdown_chart = DrawdownCurve(
+            self.charts_dir
+        )
+
+        equity_file = equity_chart.create(
+            equity.dataframe
+        )
+
+        drawdown_file = drawdown_chart.create(
+            equity.dataframe
+        )
+
+        logger.info(
+            "Chart exported -> %s",
+            equity_file,
+        )
+
+        logger.info(
+            "Chart exported -> %s",
+            drawdown_file,
+        )
+        
+        sector_chart = SectorBar(
+            self.charts_dir
+        )
+
+        sector_file = sector_chart.create(
+            analytics.sector_summary
+        )
+
+        logger.info(
+            "Chart exported -> %s",
+            sector_file,
+        )
+
+        marketcap_chart = MarketCapBar(
+            self.charts_dir
+        )
+
+        marketcap_file = marketcap_chart.create(
+            analytics.marketcap_summary
+        )
+
+        logger.info(
+            "Chart exported -> %s",
+            marketcap_file,
+        )
+
+        weekday_chart = WeekdayBar(
+            self.charts_dir
+        )
+
+        weekday_file = weekday_chart.create(
+            analytics.weekday_summary
+        )
+
+        logger.info(
+            "Chart exported -> %s",
+            weekday_file,
+        )
+
+        monthly_chart = MonthlyReturns(
+            self.charts_dir
+        )
+
+        monthly_file = monthly_chart.create(
+            analytics.monthly_summary
+        )
+
+        logger.info(
+            "Chart exported -> %s",
+            monthly_file,
+        )

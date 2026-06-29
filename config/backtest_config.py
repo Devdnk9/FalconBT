@@ -8,15 +8,15 @@ Every major component should receive ONE instance of this class.
 
 from __future__ import annotations
 
-from dataclasses import dataclass
+from dataclasses import dataclass, field
+from engine.exit.base_exit import BaseExit
+from engine.exit.partial_profit_exit import PartialProfitExit
 
-
-@dataclass(slots=True, frozen=True)
+@dataclass(slots=True)
 class BacktestConfig:
     """
     Global backtest configuration.
     """
-
     # ==========================================================
     # Portfolio
     # ==========================================================
@@ -32,7 +32,27 @@ class BacktestConfig:
     # ==========================================================
 
     risk_per_trade: float = 2_000
+    
+    # ==========================================================
+    # Exit Strategy
+    # ==========================================================
 
+  
+    exit_strategy: BaseExit = field(
+        default_factory=PartialProfitExit
+    )
+
+    # ==========================================================
+    # Partial Profit
+    # ==========================================================
+
+    partial_profit_percent: float = 3.0
+
+    partial_quantity_percent: int = 50
+
+    final_target_percent: float = 5.0
+
+    move_stop_to_entry: bool = True
     # ==========================================================
     # Stops
     # ==========================================================
@@ -104,4 +124,18 @@ class BacktestConfig:
         ):
             raise ValueError(
                 "Portfolio risk must be between 0 and 100."
+            )
+        if self.partial_profit_percent <= 0:
+            raise ValueError(
+                "Partial profit percent must be greater than zero."
+            )
+
+        if self.final_target_percent <= self.partial_profit_percent:
+            raise ValueError(
+                "Final target must be greater than partial target."
+            )
+
+        if not (0 < self.partial_quantity_percent <= 100):
+            raise ValueError(
+                "Partial quantity must be between 1 and 100."
             )
