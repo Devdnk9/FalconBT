@@ -1,0 +1,320 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+
+<meta charset="UTF-8">
+
+<title>FalconBT Report</title>
+
+<link rel="stylesheet" href="assets/style.css">
+
+</head>
+
+<body>
+
+<div class="container">
+
+<header>
+
+<h1>🚀 FalconBT Strategy Report</h1>
+
+<p>
+
+Professional Backtest Analytics
+
+</p>
+
+</header>
+
+<section class="summary">
+
+<div class="card">
+<h2>Initial Capital</h2>
+<p>{{INITIAL_CAPITAL}}</p>
+</div>
+
+<div class="card">
+<h2>Final Equity</h2>
+<p>{{FINAL_EQUITY}}</p>
+</div>
+
+<div class="card">
+<h2>Net Profit</h2>
+<p>{{NET_PROFIT}}</p>
+</div>
+
+<div class="card">
+<h2>Win Rate</h2>
+<p>{{WIN_RATE}}</p>
+</div>
+
+<div class="card">
+<h2>Profit Factor</h2>
+<p>{{PROFIT_FACTOR}}</p>
+</div>
+
+<div class="card">
+<h2>Max Drawdown</h2>
+<p>{{MAX_DRAWDOWN}}</p>
+</div>
+
+<div class="card">
+<h2>Target 1 Hit</h2>
+<p>{{TARGET1_RATE}}</p>
+</div>
+
+<div class="card">
+<h2>Target 2 Hit</h2>
+<p>{{TARGET2_RATE}}</p>
+</div>
+
+<div class="card">
+<h2>Break Even</h2>
+<p>{{BREAKEVEN_RATE}}</p>
+</div>
+
+<div class="card">
+<h2>Average Partial</h2>
+<p>{{AVG_PARTIAL}}</p>
+</div>
+
+<div class="card">
+<h2>Best Sector</h2>
+<p>{{BEST_SECTOR}}</p>
+</div>
+
+<div class="card">
+<h2>Best Market Cap</h2>
+<p>{{BEST_MARKETCAP}}</p>
+</div>
+
+</section>
+<section class="health">
+
+<div class="health-card">
+
+<h2>Strategy Health</h2>
+
+<h1>{{HEALTH}}</h1>
+
+<p>{{SCORE}}</p>
+
+</div>
+
+</section>
+<div class="health">
+
+<h2>{{HEALTH_ICON}} Strategy Health</h2>
+
+<h1>{{SCORE}} / 100</h1>
+
+<h2>{{RATING}}</h2>
+
+<h3>{{HEALTH}}</h3>
+
+<div class="health-grid">
+
+<div>
+
+<b>Profit Factor</b><br>
+
+{{PROFIT_FACTOR}}
+
+</div>
+
+<div>
+
+<b>Win Rate</b><br>
+
+{{WIN_RATE}}
+
+</div>
+
+<div>
+
+<b>Drawdown</b><br>
+
+{{MAX_DRAWDOWN}}
+
+</div>
+
+<div>
+
+<b>Average R</b><br>
+
+{{AVERAGE_R}}
+
+</div>
+
+<div>
+
+<b>Expectancy</b><br>
+
+{{EXPECTANCY}}
+
+</div>
+
+<div>
+
+<b>Trades</b><br>
+
+{{TOTAL_TRADES}}
+
+</div>
+
+</div>
+
+</div>
+
+<h2 class="section-title">
+
+Performance Charts
+
+</h2>
+
+<div class="chart-grid">
+
+<div class="chart">
+
+<h3>Equity Curve</h3>
+
+<img src="charts/equity_curve.png">
+
+</div>
+
+<div class="chart">
+
+<h3>Drawdown Curve</h3>
+
+<img src="charts/drawdown_curve.png">
+
+</div>
+
+<div class="chart">
+
+<h3>Sector Performance</h3>
+
+<img src="charts/sector_bar.png">
+
+</div>
+
+<div class="chart">
+
+<h3>Market Cap</h3>
+
+<img src="charts/marketcap_bar.png">
+
+</div>
+
+<div class="chart">
+
+<h3>Weekday Performance</h3>
+
+<img src="charts/weekday_bar.png">
+
+</div>
+
+<div class="chart">
+
+<h3>Monthly Returns</h3>
+
+<img src="charts/monthly_returns.png">
+
+</div>
+
+</div>
+
+<hr>
+<!-- ========================================================= -->
+<!-- TOP WINNING TRADES -->
+<!-- ========================================================= -->
+
+<section class="table-section">
+
+<h2>🏆 Top 10 Winning Trades</h2>
+
+<table class="trade-table">
+
+<thead>
+
+<tr>
+
+<th>Symbol</th>
+
+<th>Entry</th>
+
+<th>Exit</th>
+
+<th>Net PnL</th>
+
+<th>R-Multiple</th>
+
+<th>Exit Reason</th>
+
+</tr>
+
+</thead>
+
+<tbody>
+
+{{BEST_TRADES}}
+
+</tbody>
+
+</table>
+
+</section>
+
+
+<!-- ========================================================= -->
+<!-- TOP LOSING TRADES -->
+<!-- ========================================================= -->
+
+<section class="table-section">
+
+<h2>📉 Top 10 Losing Trades</h2>
+
+<table class="trade-table">
+
+<thead>
+
+<tr>
+
+<th>Symbol</th>
+
+<th>Entry</th>
+
+<th>Exit</th>
+
+<th>Net PnL</th>
+
+<th>R-Multiple</th>
+
+<th>Exit Reason</th>
+
+</tr>
+
+</thead>
+
+<tbody>
+
+{{WORST_TRADES}}
+
+</tbody>
+
+</table>
+
+</section>
+
+<footer>
+
+Generated automatically by FalconBT
+
+</footer>
+
+</div>
+
+</body>
+
+</html>

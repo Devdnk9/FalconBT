@@ -5,6 +5,7 @@ FalconBT Backtest Engine
 from __future__ import annotations
 from core.position import Position
 from config.backtest_config import BacktestConfig
+from engine.exit.base_exit import ExitAction
 
 from core.signal import Signal
 from core.portfolio import Portfolio
@@ -28,6 +29,11 @@ class BacktestEngine:
 
         self.config = config
         self.risk_manager = RiskManager(config)
+        self.exit_strategy = config.exit_strategy
+        print("=" * 60)
+        print(type(self.exit_strategy))
+        print(self.exit_strategy)
+        print("=" * 60)
         self.debug = True
         self.stats = {
             "signals": 0,
@@ -72,7 +78,10 @@ class BacktestEngine:
                 signal,
                 market,
             )
-
+        self._close_remaining_positions(
+            portfolio,
+            market_data,
+        )
         logger.info("=" * 60)
         logger.info("FalconBT Finished")
         logger.info("=" * 60)
@@ -86,6 +95,67 @@ class BacktestEngine:
             logger.info("%-20s : %d", key, value)
 
         return portfolio
+
+    # ==========================================================
+    # Finalize Backtest
+    # ==========================================================
+
+    def _close_remaining_positions(
+        self,
+        portfolio: Portfolio,
+        market_data: dict[str, MarketData],
+    ) -> None:
+        """
+        Close all remaining open positions using the
+        last available intraday candle.
+
+        Exit Reason:
+            End of Backtest
+        """
+
+        if not portfolio.open_positions:
+            return
+
+        logger.info("")
+        logger.info("=" * 60)
+        logger.info("Closing Remaining Positions")
+        logger.info("=" * 60)
+
+        # list() because we'll modify the dictionary
+        for symbol in list(portfolio.open_positions.keys()):
+
+            position = portfolio.open_positions[symbol]
+
+            market = market_data.get(symbol)
+
+            if (
+                market is None
+                or not market.intraday
+            ):
+                logger.warning(
+                    "%s -> No market data available for forced exit.",
+                    symbol,
+                )
+                continue
+
+            last_candle = market.intraday[-1]
+
+            position.close(
+                exit_price=last_candle.close,
+                exit_time=last_candle.timestamp,
+                reason="End of Backtest",
+            )
+
+            trade = portfolio.remove(symbol)
+
+            self.stats["positions_closed"] += 1
+
+            logger.info(
+                "%s FORCE EXIT %.2f PnL %.2f",
+                trade.symbol,
+                trade.exit_price,
+                trade.net_pnl,
+            )
 
     # ==========================================================
     # Signal Processing
@@ -246,13 +316,68 @@ class BacktestEngine:
 
                 continue
 
-            closed = position.process_candle(candle)
+            decision = self.exit_strategy.evaluate(
+                position,
+                candle,
+            )
 
-            if closed:
+            print("Decision:", decision)
+
+            if decision is None:
+                raise RuntimeError(
+                    f"{type(self.exit_strategy).__name__}.evaluate() returned None"
+                )
+
+            if decision is None:
+                raise RuntimeError(
+                    "PartialProfitExit.evaluate() returned None"
+                )
+
+            # ==========================================================
+            # HOLD
+            # ==========================================================
+
+            if decision.action is ExitAction.HOLD:
+                continue
+
+            # ==========================================================
+            # PARTIAL EXIT
+            # ==========================================================
+
+            if decision.action is ExitAction.PARTIAL_EXIT:
+
+                position.book_partial(
+                    quantity=decision.quantity,
+                    price=decision.price,
+                    timestamp=candle.timestamp,
+                )
+
+                logger.info(
+                    "%s TARGET-1 | Qty=%d | Price=%.2f | Remaining=%d",
+                    position.symbol,
+                    decision.quantity,
+                    decision.price,
+                    position.remaining_quantity,
+                )
+
+                continue
+
+            # ==========================================================
+            # FULL EXIT
+            # ==========================================================
+
+            if decision.action is ExitAction.FULL_EXIT:
+
+                position.close(
+                    exit_price=decision.price,
+                    exit_time=candle.timestamp,
+                    reason=decision.reason,
+                )
 
                 trade = portfolio.remove(
                     position.symbol
                 )
+
                 self.stats["positions_closed"] += 1
 
                 logger.info(

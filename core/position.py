@@ -79,6 +79,25 @@ class Position:
     exit_reason: str = ""
 
     # ==========================================================
+    # Partial Exit
+    # ==========================================================
+
+    remaining_quantity: int = 0
+
+    partial_exit_done: bool = False
+
+    break_even_active: bool = False
+
+    partial_exit_quantity: int = 0
+
+    partial_exit_price: float = 0.0
+
+    partial_exit_time: datetime | None = None
+
+    partial_pnl: float = 0.0    
+
+
+    # ==========================================================
     # Properties
     # ==========================================================
 
@@ -102,6 +121,13 @@ class Position:
     def is_closed(self) -> bool:
         return self.status == PositionStatus.CLOSED
 
+    @property
+    def has_open_quantity(self) -> bool:
+        """
+        Returns True while any shares/contracts remain open.
+        """
+        return self.remaining_quantity > 0
+    
     @property
     def risk_per_share(self) -> float:
         """
@@ -129,7 +155,7 @@ class Position:
         return (
             self.entry_price
             - self.current_price
-        ) * self.quantity
+        ) * self.remaining_quantity
 
     @property
     def realized_pnl(self) -> float:
@@ -140,10 +166,12 @@ class Position:
         if not self.is_closed:
             return 0.0
 
-        return (
+        final_pnl = (
             self.entry_price
             - self.exit_price
-        ) * self.quantity
+        ) * self.remaining_quantity
+
+        return self.partial_pnl + final_pnl
 
     def __repr__(self) -> str:
 
@@ -193,6 +221,7 @@ class Position:
         self.entry_price = entry_price
         self.entry_time = entry_time
         self.quantity = quantity
+        
 
         self.initial_stop = initial_stop
         self.current_stop = initial_stop
@@ -202,6 +231,7 @@ class Position:
         self.highest_price = entry_price
 
         self.status = PositionStatus.OPEN
+        self.remaining_quantity = quantity
 
     # ==========================================================
     # Update
@@ -332,6 +362,57 @@ class Position:
         return self.current_price >= self.current_stop
     
     
+    def book_partial(
+        self,
+        quantity: int,
+        price: float,
+        timestamp: datetime,
+    ) -> None:
+        """
+        Books a partial exit.
+        """
+
+        if quantity <= 0:
+            raise ValueError(
+                "Partial quantity must be greater than zero."
+            )
+
+        if quantity > self.remaining_quantity:
+            raise ValueError(
+                "Partial quantity exceeds remaining quantity."
+            )
+
+        pnl = (
+            self.entry_price - price
+        ) * quantity
+
+        self.partial_pnl += pnl
+
+        self.partial_exit_done = True
+
+        self.break_even_active = True
+
+        self.partial_exit_quantity += quantity
+
+        self.current_stop = self.entry_price
+
+        self.partial_exit_price = price
+
+        self.partial_exit_time = timestamp
+
+        self.remaining_quantity -= quantity
+
+        # if self.remaining_quantity == 0:
+        #     self.status = PositionStatus.CLOSED
+
+        print(
+            f"PARTIAL EXIT "
+            f"{quantity} @ {price:.2f}"
+        )
+
+
+
+
     # ==========================================================
     # Close Position
     # ==========================================================
@@ -370,7 +451,9 @@ class Position:
         print(f"Symbol      : {self.symbol}")
         print(f"Entry Price : {self.entry_price:.2f}")
         print(f"Exit Price  : {self.exit_price:.2f}")
-        print(f"Quantity    : {self.quantity}")
+        print(f"Original Qty : {self.quantity}")
+        print(f"Remaining Qty: {self.remaining_quantity}")
+        print(f"Partial Qty  : {self.partial_exit_quantity}")
         print(f"PnL         : {self.realized_pnl:.2f}")
         print(f"Reason      : {reason}")
         print("=" * 60)
@@ -419,6 +502,13 @@ class Position:
             trailing_stop=self.current_stop,
 
             risk_per_share=self.risk_per_share,
+            partial_exit_quantity=self.partial_exit_quantity,
+
+            partial_exit_price=self.partial_exit_price,
+
+            partial_exit_time=self.partial_exit_time,
+
+            partial_pnl=self.partial_pnl,
 
             gross_pnl=self.realized_pnl,
             net_pnl=self.realized_pnl,

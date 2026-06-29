@@ -1,36 +1,43 @@
 # Python
 __pycache__/
-*.pyc
+*.py[cod]
 *.pyo
 *.pyd
 
-# Virtual Environments
+# Virtual Environment
+.venv/
 venv/
-.env
+env/
 
 # macOS
 .DS_Store
 
-# IDE
+# VSCode
 .vscode/
-.idea/
 
 # Logs
 logs/
 *.log
 
-# Output Reports
-output/
-
 # Cache
 cache/
 
-# Python
+# Output Reports
+output/
+
+# Python cache
 .pytest_cache/
 
 # Jupyter
 .ipynb_checkpoints/
 
-# Build
-dist/
-build/
+# Coverage
+.coverage
+htmlcov/
+
+# Temporary
+*.tmp
+*.bak
+
+# Environment
+.env
