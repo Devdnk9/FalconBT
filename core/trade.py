@@ -47,6 +47,7 @@ class Trade:
 
     exit_reason: str
 
+    
     # ---------------------------------------------------------
     # Risk
     # ---------------------------------------------------------
@@ -75,6 +76,19 @@ class Trade:
 
     signal_time: datetime
 
+
+    # ==========================================================
+    # Partial Exit
+    # ==========================================================
+
+    partial_exit_quantity: int = 0
+
+    partial_exit_price: float = 0.0
+
+    partial_exit_time: datetime | None = None
+
+    partial_pnl: float = 0.0
+
     # =========================================================
     # Convenience Properties
     # =========================================================
@@ -85,6 +99,27 @@ class Trade:
         Trade duration.
         """
         return self.exit_time - self.entry_time
+    
+    @property
+    def has_partial_exit(self) -> bool:
+        """
+        True if a partial exit occurred.
+        """
+        return self.partial_exit_quantity > 0
+
+    @property
+    def remaining_quantity(self) -> int:
+        """
+        Quantity exited at the final exit.
+        """
+        return self.quantity - self.partial_exit_quantity
+    
+    @property
+    def exit_count(self) -> int:
+        """
+        Number of exit events.
+        """
+        return 2 if self.has_partial_exit else 1
 
     @property
     def is_winner(self) -> bool:
@@ -119,8 +154,7 @@ class Trade:
         return (
             f"Trade("
             f"{self.symbol}, "
-            f"{self.side.name}, "
-            f"Entry={self.entry_price:.2f}, "
-            f"Exit={self.exit_price:.2f}, "
-            f"PnL={self.net_pnl:.2f})"
+            f"PnL={self.net_pnl:.2f}, "
+            f"Partial={self.partial_exit_quantity}, "
+            f"Exit={self.exit_reason})"
         )

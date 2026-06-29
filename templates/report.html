@@ -59,8 +59,50 @@ Professional Backtest Analytics
 <p>{{MAX_DRAWDOWN}}</p>
 </div>
 
-</section>
+<div class="card">
+<h2>Target 1 Hit</h2>
+<p>{{TARGET1_RATE}}</p>
+</div>
 
+<div class="card">
+<h2>Target 2 Hit</h2>
+<p>{{TARGET2_RATE}}</p>
+</div>
+
+<div class="card">
+<h2>Break Even</h2>
+<p>{{BREAKEVEN_RATE}}</p>
+</div>
+
+<div class="card">
+<h2>Average Partial</h2>
+<p>{{AVG_PARTIAL}}</p>
+</div>
+
+<div class="card">
+<h2>Best Sector</h2>
+<p>{{BEST_SECTOR}}</p>
+</div>
+
+<div class="card">
+<h2>Best Market Cap</h2>
+<p>{{BEST_MARKETCAP}}</p>
+</div>
+
+</section>
+<section class="health">
+
+<div class="health-card">
+
+<h2>Strategy Health</h2>
+
+<h1>{{HEALTH}}</h1>
+
+<p>{{SCORE}}</p>
+
+</div>
+
+</section>
 <div class="health">
 
 <h2>{{HEALTH_ICON}} Strategy Health</h2>
@@ -183,45 +225,87 @@ Performance Charts
 
 </div>
 
-<h2 class="section-title">
+<hr>
+<!-- ========================================================= -->
+<!-- TOP WINNING TRADES -->
+<!-- ========================================================= -->
 
-Top Winning Trades
+<section class="table-section">
 
-</h2>
+<h2>🏆 Top 10 Winning Trades</h2>
 
-<table>
+<table class="trade-table">
 
-<tr>
-
-<th>Symbol</th>
-
-<th>PnL</th>
-
-</tr>
-
-{{TOP_TRADES}}
-
-</table>
-
-<h2 class="section-title">
-
-Worst Trades
-
-</h2>
-
-<table>
+<thead>
 
 <tr>
 
 <th>Symbol</th>
 
-<th>PnL</th>
+<th>Entry</th>
+
+<th>Exit</th>
+
+<th>Net PnL</th>
+
+<th>R-Multiple</th>
+
+<th>Exit Reason</th>
 
 </tr>
 
-{{BOTTOM_TRADES}}
+</thead>
+
+<tbody>
+
+{{BEST_TRADES}}
+
+</tbody>
 
 </table>
+
+</section>
+
+
+<!-- ========================================================= -->
+<!-- TOP LOSING TRADES -->
+<!-- ========================================================= -->
+
+<section class="table-section">
+
+<h2>📉 Top 10 Losing Trades</h2>
+
+<table class="trade-table">
+
+<thead>
+
+<tr>
+
+<th>Symbol</th>
+
+<th>Entry</th>
+
+<th>Exit</th>
+
+<th>Net PnL</th>
+
+<th>R-Multiple</th>
+
+<th>Exit Reason</th>
+
+</tr>
+
+</thead>
+
+<tbody>
+
+{{WORST_TRADES}}
+
+</tbody>
+
+</table>
+
+</section>
 
 <footer>
 

@@ -196,6 +196,29 @@ class Analytics:
             )
             .head(10)
         )
+    
+    @property
+    def best_trade_objects(self) -> list[Trade]:
+        """
+        Top 10 winning Trade objects.
+        """
+
+        return sorted(
+            self.trades,
+            key=lambda t: t.net_pnl,
+            reverse=True,
+        )[:10]
+    
+    @property
+    def worst_trade_objects(self) -> list[Trade]:
+        """
+        Top 10 losing Trade objects.
+        """
+
+        return sorted(
+        self.trades,
+        key=lambda t: t.net_pnl,
+    )[:10]
 
     # ==========================================================
     # Summary

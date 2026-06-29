@@ -215,6 +215,59 @@ class Statistics:
 
         return mean(hours) if hours else 0.0
 
+    @property
+    def target1_hit_rate(self) -> float:
+
+        if not self.trades:
+            return 0.0
+
+        hits = sum(
+            trade.has_partial_exit
+            for trade in self.trades
+        )
+
+        return hits / len(self.trades) * 100
+    
+    @property
+    def target2_hit_rate(self) -> float:
+
+        target2 = sum(
+            trade.exit_reason == "Target 2"
+            for trade in self.trades
+        )
+
+        if not self.trades:
+            return 0.0
+
+        return target2 / len(self.trades) * 100
+    
+    @property
+    def breakeven_rate(self) -> float:
+
+        breakeven = sum(
+            trade.exit_reason == "Break Even"
+            for trade in self.trades
+        )
+
+        if not self.trades:
+            return 0.0
+
+        return breakeven / len(self.trades) * 100
+    
+    @property
+    def average_partial_profit(self) -> float:
+
+        partials = [
+            trade.partial_pnl
+            for trade in self.trades
+            if trade.has_partial_exit
+        ]
+
+        if not partials:
+            return 0.0
+
+        return sum(partials) / len(partials)
+
     # ==========================================================
     # Printing
     # ==========================================================
@@ -249,6 +302,14 @@ Profit Factor    : {self.profit_factor:.2f}
 Average R        : {self.average_r:.2f}
 
 Expectancy       : {self.expectancy:,.2f}
+
+Target 1 Hit %     : {self.target1_hit_rate:.2f}%
+
+Target 2 Hit %     : {self.target2_hit_rate:.2f}%
+
+Break Even %       : {self.breakeven_rate:.2f}%
+
+Average Partial    : {self.average_partial_profit:,.2f}
 
 Avg Hold (Hours) : {self.average_hold_hours:.2f}
 

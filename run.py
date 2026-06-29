@@ -181,10 +181,11 @@ html = HTMLReport(
 )
 
 report = html.generate(
-    statistics=stats,
-    equity=equity,
-    drawdown=drawdown,
-    score=score,
+    stats,
+    equity,
+    drawdown,
+    score,
+    analytics,
 )
 
 print()

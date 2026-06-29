@@ -5,6 +5,7 @@ FalconBT Backtest Engine
 from __future__ import annotations
 from core.position import Position
 from config.backtest_config import BacktestConfig
+from engine.exit.base_exit import ExitAction
 
 from core.signal import Signal
 from core.portfolio import Portfolio
@@ -29,6 +30,10 @@ class BacktestEngine:
         self.config = config
         self.risk_manager = RiskManager(config)
         self.exit_strategy = config.exit_strategy
+        print("=" * 60)
+        print(type(self.exit_strategy))
+        print(self.exit_strategy)
+        print("=" * 60)
         self.debug = True
         self.stats = {
             "signals": 0,
@@ -316,11 +321,52 @@ class BacktestEngine:
                 candle,
             )
 
-            if decision.action.name == "HOLD":
+            print("Decision:", decision)
+
+            if decision is None:
+                raise RuntimeError(
+                    f"{type(self.exit_strategy).__name__}.evaluate() returned None"
+                )
+
+            if decision is None:
+                raise RuntimeError(
+                    "PartialProfitExit.evaluate() returned None"
+                )
+
+            # ==========================================================
+            # HOLD
+            # ==========================================================
+
+            if decision.action is ExitAction.HOLD:
+                continue
+
+            # ==========================================================
+            # PARTIAL EXIT
+            # ==========================================================
+
+            if decision.action is ExitAction.PARTIAL_EXIT:
+
+                position.book_partial(
+                    quantity=decision.quantity,
+                    price=decision.price,
+                    timestamp=candle.timestamp,
+                )
+
+                logger.info(
+                    "%s TARGET-1 | Qty=%d | Price=%.2f | Remaining=%d",
+                    position.symbol,
+                    decision.quantity,
+                    decision.price,
+                    position.remaining_quantity,
+                )
 
                 continue
 
-            elif decision.action.name == "FULL_EXIT":
+            # ==========================================================
+            # FULL EXIT
+            # ==========================================================
+
+            if decision.action is ExitAction.FULL_EXIT:
 
                 position.close(
                     exit_price=decision.price,

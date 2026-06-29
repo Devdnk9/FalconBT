@@ -301,3 +301,106 @@ grid-template-columns:1fr;
     margin-bottom:8px;
 
 }
+
+.health{
+
+margin:40px 0;
+
+}
+
+.health-card{
+
+background:#1b5e20;
+
+padding:30px;
+
+border-radius:12px;
+
+text-align:center;
+
+box-shadow:0 5px 20px rgba(0,0,0,.25);
+
+}
+
+.health-card h1{
+
+font-size:42px;
+
+margin:10px 0;
+
+}
+
+.health-card p{
+
+font-size:22px;
+
+opacity:.9;
+
+}
+/* =======================================================
+   Trade Tables
+======================================================= */
+
+.table-section{
+
+margin-top:40px;
+
+}
+
+.trade-table{
+
+width:100%;
+
+border-collapse:collapse;
+
+margin-top:20px;
+
+background:#1d2436;
+
+border-radius:10px;
+
+overflow:hidden;
+
+font-size:15px;
+
+}
+
+.trade-table thead{
+
+background:#2b3449;
+
+}
+
+.trade-table th{
+
+padding:14px;
+
+text-align:left;
+
+font-weight:600;
+
+color:#fff;
+
+}
+
+.trade-table td{
+
+padding:13px 14px;
+
+border-bottom:1px solid #2d3547;
+
+}
+
+.trade-table tbody tr:nth-child(even){
+
+background:#20293d;
+
+}
+
+.trade-table tbody tr:hover{
+
+background:#2a3550;
+
+transition:.2s;
+
+}
